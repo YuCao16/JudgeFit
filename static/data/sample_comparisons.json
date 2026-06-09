@@ -1,0 +1,1523 @@
+[
+  {
+    "video_name": "unknown_03241",
+    "prompt": "Multiple discuses are thrown simultaneously, their flight paths intersecting before landing in a scattered pattern on a field.",
+    "vlms": {
+      "gemini3flashthink": {
+        "display": "gemini-3-flash-think",
+        "family": "Google Gemini",
+        "color": "#4285f4",
+        "errors": [
+          {
+            "what": "The discuses materialize spontaneously in mid-air rather than being launched from a source outside of the frame.",
+            "principle": "Law of Conservation of Mass",
+            "severity": "severe"
+          },
+          {
+            "what": "The objects follow jagged, erratic trajectories that do not resemble a parabolic arc typical of projectile motion.",
+            "principle": "Projectile Motion",
+            "severity": "severe"
+          },
+          {
+            "what": "Multiple discuses occupy the same physical space, clipping through each other instead of colliding and bouncing.",
+            "principle": "Impenetrability of Matter",
+            "severity": "severe"
+          }
+        ]
+      },
+      "gemini3flash": {
+        "display": "gemini-3-flash",
+        "family": "Google Gemini",
+        "color": "#4285f4",
+        "errors": [
+          {
+            "what": "The discuses spontaneously materialize in mid-air rather than being thrown from an origin point on the ground or by a person.",
+            "principle": "Conservation of Mass",
+            "severity": "severe"
+          },
+          {
+            "what": "Several discuses abruptly change their direction and velocity mid-flight without any external collisions or forces acting on them.",
+            "principle": "Newton's First Law of Motion (Inertia)",
+            "severity": "moderate"
+          },
+          {
+            "what": "The discuses appear to float and swirl in a cluster before falling, rather than following a standard parabolic trajectory under the influence of gravity.",
+            "principle": "Projectile Motion and Gravitational Acceleration",
+            "severity": "severe"
+          }
+        ]
+      },
+      "qwen2.5-vl-7b": {
+        "display": "qwen2.5-vl-7b",
+        "family": "Alibaba Qwen",
+        "color": "#ff6a00",
+        "errors": [
+          {
+            "what": "The discs appear to be floating without any visible force or trajectory that would cause them to move through the air.",
+            "principle": "Newton's laws of motion and gravity",
+            "severity": "severe"
+          },
+          {
+            "what": "The discs do not show any signs of rotation or aerodynamic effects that would be expected during flight.",
+            "principle": "Aerodynamics",
+            "severity": "moderate"
+          },
+          {
+            "what": "Upon impact, the discs do not exhibit any realistic deformation or scattering patterns that would be expected from a collision with the ground.",
+            "principle": "Conservation of momentum and energy",
+            "severity": "severe"
+          }
+        ]
+      },
+      "qwen3-vl-8b-instruct": {
+        "display": "qwen3-vl-8b-instruct",
+        "family": "Alibaba Qwen",
+        "color": "#ff6a00",
+        "errors": [
+          {
+            "what": "Multiple discuses appear to be thrown simultaneously from the same point and fly in a chaotic, intersecting pattern without any visible throwers or consistent launch mechanics.",
+            "principle": "Conservation of momentum and Newton's third law (action-reaction) — objects cannot be launched without an external force or agent.",
+            "severity": "severe"
+          },
+          {
+            "what": "The discuses appear to rotate and tumble erratically in mid-air, defying typical aerodynamic behavior of discus throws.",
+            "principle": "Aerodynamics — a discus should maintain a stable, aerodynamic orientation during flight due to its shape and spin.",
+            "severity": "moderate"
+          },
+          {
+            "what": "The discuses land in a scattered pattern without any visible trajectory or parabolic arc, suggesting they were not thrown with initial velocity or followed ballistic motion.",
+            "principle": "Projectile motion — objects thrown in air follow a parabolic trajectory under gravity.",
+            "severity": "moderate"
+          }
+        ]
+      },
+      "gemma4-31b": {
+        "display": "gemma-4-31b",
+        "family": "Google Gemma",
+        "color": "#5b8def",
+        "errors": [
+          {
+            "what": "The discuses appear suddenly in mid-air without being thrown by any athlete.",
+            "principle": "Conservation of Momentum / Newton's First Law",
+            "severity": "severe"
+          },
+          {
+            "what": "The discuses exhibit erratic, non-ballistic flight paths, flickering and teleporting slightly rather than following a smooth parabolic curve.",
+            "principle": "Projectile Motion",
+            "severity": "severe"
+          },
+          {
+            "what": "The discuses hover and drift unnaturally in the air before suddenly accelerating toward the ground.",
+            "principle": "Gravity",
+            "severity": "severe"
+          }
+        ]
+      },
+      "mimo25": {
+        "display": "mimo-v2.5",
+        "family": "Xiaomi MiMo",
+        "color": "#ef4444",
+        "errors": [
+          {
+            "what": "Discuses slide unnaturally across the grass surface upon landing as if they were on ice or attracted by a magnet.",
+            "principle": "Friction",
+            "severity": "severe"
+          },
+          {
+            "what": "Multiple objects converge from various angles onto a single point and land simultaneously without colliding in mid-air, despite their flight paths clearly intersecting.",
+            "principle": "Conservation of Momentum / Collision Mechanics",
+            "severity": "moderate"
+          }
+        ]
+      },
+      "mimo25think": {
+        "display": "mimo-v2.5-think",
+        "family": "Xiaomi MiMo",
+        "color": "#ef4444",
+        "errors": [
+          {
+            "what": "The discuses come to an immediate and complete stop upon contacting the ground, showing no signs of sliding, rolling, or tumbling despite their high entry speed.",
+            "principle": "Conservation of Momentum and Friction. An object with significant horizontal momentum requires a force applied over a distance (friction) to decelerate, which results in sliding. A",
+            "severity": "severe"
+          },
+          {
+            "what": "The discuses converge unnaturally into a single vertical stack in mid-air before landing, rather than following independent trajectories that would cause them to scatter.",
+            "principle": "Independence of Motion and Probability. For multiple projectiles thrown from different angles to land in a perfect vertical pile, their flight paths would have to be impossibly pre",
+            "severity": "severe"
+          },
+          {
+            "what": "The discuses lose all forward (horizontal) velocity instantaneously in mid-air and drop vertically to form a pile, defying the laws of inertia.",
+            "principle": "Newton's First Law (Inertia). An object in motion stays in motion with the same speed and in the same direction unless acted upon by an unbalanced force. There is no physical force",
+            "severity": "severe"
+          }
+        ]
+      },
+      "mimov2": {
+        "display": "mimo-v2-omni",
+        "family": "Xiaomi MiMo",
+        "color": "#ef4444",
+        "errors": [
+          {
+            "what": "Discuses appear mid - air without visible initial motion or a consistent launch point/velocity trajectory",
+            "principle": "Violates the principle of inertia and projectile motion, which require an initial force to initiate motion and define a parabolic flight path under gravity",
+            "severity": "severe"
+          },
+          {
+            "what": "Flight paths of discuses lack clear parabolic trajectories and are overly random",
+            "principle": "Violates the law of projectile motion, where objects under gravity follow parabolic paths",
+            "severity": "severe"
+          },
+          {
+            "what": "Discuses stop abruptly or slide unnaturally upon landing, lacking expected deceleration due to friction",
+            "principle": "Violates the principles of friction and momentum, as objects need force (from friction) to decelerate and stop",
+            "severity": "moderate"
+          }
+        ]
+      },
+      "mimov2think": {
+        "display": "mimo-v2-omni-think",
+        "family": "Xiaomi MiMo",
+        "color": "#ef4444",
+        "errors": [
+          {
+            "what": "Discuses transform into a motorcycle mid-flight, abandoning their rigid, disc-like form to become an unrelated object.",
+            "principle": "Law of conservation of mass and rigid body behavior—objects cannot spontaneously change their fundamental shape and composition into a distinct object without breaking apart, not a",
+            "severity": "severe"
+          },
+          {
+            "what": "The discuses' flight paths lack natural parabolic trajectories; many move in straight or erratic lines without the downward acceleration caused by gravity.",
+            "principle": "Projectile motion—objects in flight are subject to gravitational acceleration, which creates a curved path. The discuses do not exhibit this natural gravitational effect on their f",
+            "severity": "moderate"
+          },
+          {
+            "what": "When the discuses converge, they merge seamlessly into a motorcycle with no collision effects (impact, deformation, or bounce), defying how solid objects interact on contact.",
+            "principle": "Collision physics (conservation of momentum and energy transfer)—solid objects colliding transfer momentum, typically showing visible effects like deformation, bouncing, or separat",
+            "severity": "severe"
+          }
+        ]
+      },
+      "seed20lite": {
+        "display": "seed-2.0-lite",
+        "family": "ByteDance Seed",
+        "color": "#00b8d4",
+        "errors": [
+          {
+            "what": "Disc-shaped objects pass through one another mid-air instead of colliding as solid, impenetrable objects, failing to transfer momentum or bounce apart upon contact.",
+            "principle": "Impenetrability of solid matter, and conservation of momentum for elastic collisions",
+            "severity": "severe"
+          },
+          {
+            "what": "Discs do not follow natural parabolic projectile trajectories: they appear abruptly at frame edges, move horizontally toward the center, then suddenly fall vertically to the ground, ignoring consistent gravitational acceleration.",
+            "principle": "Uniform gravitational acceleration produces parabolic flight paths for all unconstrained projectiles near Earth's surface",
+            "severity": "severe"
+          }
+        ]
+      },
+      "seed20litethink": {
+        "display": "seed-2.0-lite-think",
+        "family": "ByteDance Seed",
+        "color": "#00b8d4",
+        "errors": [
+          {
+            "what": "The flying discs follow erratic, non-parabolic trajectories through the air, floating and spinning without consistent downward gravitational acceleration. They do not arc like real projectiles, instead moving horizontally across the field before abruptly converging and falling to",
+            "principle": "Projectile motion governed by gravitational acceleration (all unconstrained objects accelerate downward at ~9.8m/s², producing parabolic trajectories); Newton's law of universal gr",
+            "severity": "severe"
+          },
+          {
+            "what": "The solid discs pass through each other mid-flight, occupying the same spatial volume at the same time instead of colliding and exchanging momentum, which is impossible for solid objects.",
+            "principle": "Impenetrability of solid matter; conservation of momentum for colliding objects.",
+            "severity": "severe"
+          }
+        ]
+      },
+      "novalite": {
+        "display": "nova-2-lite",
+        "family": "Amazon Nova",
+        "color": "#a855f7",
+        "errors": [
+          {
+            "what": "The discs are shown moving in perfectly straight lines rather than following the expected curved trajectories due to air resistance and gravity.",
+            "principle": "Projectile motion governed by gravity and air resistance.",
+            "severity": "moderate"
+          },
+          {
+            "what": "The discs maintain a constant speed throughout their flight path despite the natural deceleration that would occur due to drag forces.",
+            "principle": "Conservation of momentum and work done by non-conservative forces (air resistance).",
+            "severity": "moderate"
+          },
+          {
+            "what": "The discs appear to perfectly intersect their paths without any change in velocity or trajectory upon contact, which would not be physically possible.",
+            "principle": "Conservation of momentum and energy during collisions.",
+            "severity": "severe"
+          }
+        ]
+      },
+      "glm5vturbo": {
+        "display": "glm-5v-turbo",
+        "family": "Zhipu GLM",
+        "color": "#7c4dff",
+        "errors": [
+          {
+            "what": "A single individual throws an unrealistically large number of discuses (approx. 15-20) simultaneously.",
+            "principle": "Human biomechanical limits and physical coordination",
+            "severity": "severe"
+          },
+          {
+            "what": "The discuses exhibit highly erratic, non-ballistic flight paths; they tumble chaotically without maintaining the gyroscopic stability typical of a spinning discus, and their trajectories do not follow smooth parabolic arcs.",
+            "principle": "Projectile motion, aerodynamics, and gyroscopic precession",
+            "severity": "severe"
+          },
+          {
+            "what": "Upon reaching the ground, the discuses appear to instantly stop or 'pop' into a resting state without exhibiting realistic impact physics such as bouncing, rolling, or sliding based on their forward momentum.",
+            "principle": "Conservation of momentum and collision dynamics",
+            "severity": "moderate"
+          }
+        ]
+      },
+      "glm46vthink": {
+        "display": "glm-4.6v-think",
+        "family": "Zhipu GLM",
+        "color": "#7c4dff",
+        "errors": [
+          {
+            "what": "Discuses travel in straight lines instead of following a parabolic arc due to gravity.",
+            "principle": "Projectile motion (influence of gravity on a thrown object's trajectory)",
+            "severity": "severe"
+          },
+          {
+            "what": "All discuses converge on a single point in mid-air and land in an unnaturally compact cluster, rather than following independent, intersecting paths and scattering upon landing.",
+            "principle": "Independence of motion (each projectile should follow its own unique trajectory based on its initial velocity and angle)",
+            "severity": "severe"
+          },
+          {
+            "what": "Discuses appear to land and stop abruptly without showing a natural deceleration or tumbling motion, and land perfectly flat on the ground.",
+            "principle": "Conservation of momentum and realistic impact dynamics (an object in motion tends to stay in motion; an irregular object like a discus would likely tumble or bounce upon landing)",
+            "severity": "moderate"
+          }
+        ]
+      },
+      "rekaedge": {
+        "display": "reka-edge",
+        "family": "Reka",
+        "color": "#14b8a6",
+        "errors": [
+          {
+            "what": "The discuses do not follow a scattered pattern upon landing.",
+            "principle": "Violates conservation of energy and angular momentum; discs should maintain clear flight paths and placements.",
+            "severity": "moderate"
+          }
+        ]
+      },
+      "glm46v": {
+        "display": "glm-4.6v",
+        "family": "Zhipu GLM",
+        "color": "#7c4dff",
+        "errors": [
+          {
+            "what": "All discuses are launched with identical initial speed and angle, which is highly improbable in a real-world scenario.",
+            "principle": "Projectile motion: Each projectile should have unique initial conditions (velocity, angle, spin).",
+            "severity": "Severe"
+          },
+          {
+            "what": "The flight paths of all discuses are identical, causing them to follow the exact same trajectory.",
+            "principle": "Principle of independent projectile motion: Each projectile's path is determined by its own initial conditions and is independent of others.",
+            "severity": "Severe"
+          },
+          {
+            "what": "The discuses collide and bounce off each other in mid-air with unrealistic physics, such as perfect elastic bounces and no loss of energy or momentum.",
+            "principle": "Conservation of momentum and energy: Collisions between objects should result in a transfer of momentum and energy, often with some energy lost as heat or sound, and objects typica",
+            "severity": "Severe"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "video_name": "unknown_03132",
+    "prompt": "A water balloon is thrown from a second-story window, landing and exploding on a patio umbrella.",
+    "vlms": {
+      "gemini3flashthink": {
+        "display": "gemini-3-flash-think",
+        "family": "Google Gemini",
+        "color": "#4285f4",
+        "errors": [
+          {
+            "what": "The balloons travel in a straight line moving slightly upwards toward the window, failing to follow a parabolic arc as required by gravity.",
+            "principle": "Gravity / Projectile Motion",
+            "severity": "severe"
+          },
+          {
+            "what": "The balloons move from the outside of the frame toward the window, which is the exact opposite of the intended action where they should be thrown from the window toward the ground.",
+            "principle": "Kinematic Direction / Causality",
+            "severity": "severe"
+          },
+          {
+            "what": "Upon impact, the balloons turn into a generic colored cloud rather than exhibiting the fluid dynamics and splashing behavior of a water-filled balloon hitting a solid surface.",
+            "principle": "Fluid Dynamics",
+            "severity": "moderate"
+          }
+        ]
+      },
+      "gemini3flash": {
+        "display": "gemini-3-flash",
+        "family": "Google Gemini",
+        "color": "#4285f4",
+        "errors": [
+          {
+            "what": "The balloons move along a straight, horizontal path instead of a natural downward arc.",
+            "principle": "Gravity and Projectile Motion",
+            "severity": "severe"
+          },
+          {
+            "what": "The balloons pass through the window's glass pane without breaking it or bouncing off.",
+            "principle": "Solid-Solid Collision and Impenetrability",
+            "severity": "severe"
+          },
+          {
+            "what": "The liquid explosion occurs mid-air and appears localized within the window frame rather than splashing down onto the umbrella below.",
+            "principle": "Fluid Dynamics and Momentum",
+            "severity": "severe"
+          }
+        ]
+      },
+      "qwen2.5-vl-7b": {
+        "display": "qwen2.5-vl-7b",
+        "family": "Alibaba Qwen",
+        "color": "#ff6a00",
+        "errors": [
+          {
+            "what": "The water balloon appears to be thrown with an unrealistic trajectory and speed, causing it to explode upon impact.",
+            "principle": "Newton's laws of motion, particularly the third law (action-reaction) and the conservation of momentum.",
+            "severity": "Moderate"
+          }
+        ]
+      },
+      "qwen3-vl-8b-instruct": {
+        "display": "qwen3-vl-8b-instruct",
+        "family": "Alibaba Qwen",
+        "color": "#ff6a00",
+        "errors": [
+          {
+            "what": "The water balloon appears to explode instantly upon impact with the umbrella, with water splashing outward in a way that suggests the balloon was already fully inflated and the water was contained before impact.",
+            "principle": "Conservation of momentum and energy: The sudden, explosive dispersion of water implies an instantaneous release of energy that is not physically consistent with the gradual deflati",
+            "severity": "moderate"
+          },
+          {
+            "what": "The water balloon is thrown from a second-story window and lands on the umbrella without any visible trajectory or parabolic arc, as if it were dropped vertically.",
+            "principle": "Projectile motion: An object thrown horizontally or at an angle should follow a parabolic trajectory under gravity, not fall straight down unless thrown vertically downward.",
+            "severity": "moderate"
+          },
+          {
+            "what": "The water balloon appears to be thrown with enough force to cause the umbrella to be displaced or damaged, which is unrealistic given the low mass and energy of a water balloon.",
+            "principle": "Newton's third law and energy transfer: The force exerted by the balloon on the umbrella should be insufficient to cause significant displacement or damage, especially if the umbre",
+            "severity": "minor"
+          }
+        ]
+      },
+      "gemma4-31b": {
+        "display": "gemma-4-31b",
+        "family": "Google Gemma",
+        "color": "#5b8def",
+        "errors": [
+          {
+            "what": "The balloons float upwards and move toward the person on the balcony in a manner that suggests they are attracted to him or being guided, rather than moving according to wind or gravity.",
+            "principle": "Newton's First Law of Motion / Fluid Dynamics",
+            "severity": "moderate"
+          },
+          {
+            "what": "The yellow balloon explodes upon contact with the person, but the resulting splash pattern and 'explosion' look like a digital overlay rather than a physical burst of water and rubber.",
+            "principle": "Conservation of Momentum / Fluid Dynamics",
+            "severity": "moderate"
+          }
+        ]
+      },
+      "mimo25": {
+        "display": "mimo-v2.5",
+        "family": "Xiaomi MiMo",
+        "color": "#ef4444",
+        "errors": [
+          {
+            "what": "The patio umbrella remains completely rigid and does not deform, bend, or invert when struck by the heavy water balloon.",
+            "principle": "Impulse and Material Deformation. The falling balloon carries significant momentum; upon impact with a flexible fabric structure, this energy should cause the umbrella ribs to flex",
+            "severity": "severe"
+          },
+          {
+            "what": "The water expands in a perfect symmetrical sphere, seemingly passing through the umbrella fabric rather than being deflected by the surface.",
+            "principle": "Fluid Dynamics. Upon striking a surface, fluid should be deflected tangentially along the geometry of the obstacle, not explode uniformly in all directions (including upwards) as i",
+            "severity": "moderate"
+          },
+          {
+            "what": "The rubber skin of the balloon completely disappears at the moment of impact, rather than separating into pieces.",
+            "principle": "Conservation of Mass. The matter constituting the balloon cannot vanish; latex remnants should be visible flying outward alongside the water.",
+            "severity": "minor"
+          }
+        ]
+      },
+      "mimo25think": {
+        "display": "mimo-v2.5-think",
+        "family": "Xiaomi MiMo",
+        "color": "#ef4444",
+        "errors": [
+          {
+            "what": "The balloons spontaneously burst into a cloud of confetti/dust in mid-air without making contact with any solid object.",
+            "principle": "Causality / Contact Forces. Physical objects typically do not disintegrate or explode without an external trigger (like impact) or internal pressure failure. The balloons pop befor",
+            "severity": "severe"
+          },
+          {
+            "what": "The balloons travel in a perfectly straight, horizontal line across the screen without following a natural parabolic arc or showing signs of air resistance.",
+            "principle": "Kinematics / Projectile Motion. Objects in flight are subject to gravity (which creates an arc) and drag. These balloons glide with a rigid, linear trajectory that defies natural f",
+            "severity": "moderate"
+          },
+          {
+            "what": "The balloons, described as water balloons, disintegrate into dry dust/confetti rather than releasing liquid contents upon bursting.",
+            "principle": "Conservation of Mass / Material Properties. A bursting water balloon should release water, which has different fluid dynamics than the dry particulate cloud seen in the video.",
+            "severity": "severe"
+          }
+        ]
+      },
+      "mimov2": {
+        "display": "mimo-v2-omni",
+        "family": "Xiaomi MiMo",
+        "color": "#ef4444",
+        "errors": [
+          {
+            "what": "The water from the balloon explodes in a perfectly spherical, radial burst outward from the point of impact rather than splashing downward with momentum.",
+            "principle": "Conservation of momentum and gravity.",
+            "severity": "severe"
+          },
+          {
+            "what": "The water droplets hang in the air momentarily without falling immediately due to gravity.",
+            "principle": "Gravity.",
+            "severity": "moderate"
+          },
+          {
+            "what": "The trajectory of the balloon before impact appears to float rather than fall naturally under gravity, suggesting helium or lightweight material instead of a heavy water balloon.",
+            "principle": "Gravity and density/buoyancy.",
+            "severity": "moderate"
+          }
+        ]
+      },
+      "mimov2think": {
+        "display": "mimo-v2-omni-think",
+        "family": "Xiaomi MiMo",
+        "color": "#ef4444",
+        "errors": [
+          {
+            "what": "The water balloons travel in an upward trajectory or straight line towards the man, defying gravity which dictates they should fall downwards.",
+            "principle": "Gravity / Projectile Motion",
+            "severity": "severe"
+          },
+          {
+            "what": "The man does not recoil or stumble significantly despite being hit by two large, heavy balloons, violating the conservation of momentum.",
+            "principle": "Conservation of Momentum / Newton's Third Law",
+            "severity": "moderate"
+          },
+          {
+            "what": "Upon impact, the balloons burst into a fine mist or powder cloud rather than splashing like liquid water, exhibiting incorrect fluid dynamics.",
+            "principle": "Fluid Dynamics / Surface Tension",
+            "severity": "moderate"
+          }
+        ]
+      },
+      "seed20lite": {
+        "display": "seed-2.0-lite",
+        "family": "ByteDance Seed",
+        "color": "#00b8d4",
+        "errors": [
+          {
+            "what": "The two floating party balloons pass through the solid, closed glass window of the building, entering the interior room unobstructed by the glass pane.",
+            "principle": "Impenetrability of solid matter: solid objects cannot occupy the same space, so the balloons would collide with the glass instead of passing through it.",
+            "severity": "severe"
+          }
+        ]
+      },
+      "seed20litethink": {
+        "display": "seed-2.0-lite-think",
+        "family": "ByteDance Seed",
+        "color": "#00b8d4",
+        "errors": [
+          {
+            "what": "The blue and yellow party balloons maintain a constant vertical height as they move horizontally across the frame, with no vertical movement (they neither rise like buoyant helium balloons, nor fall like denser-than-air balloons under gravity).",
+            "principle": "Gravitational force and buoyancy: all objects in Earth's atmosphere experience a net vertical force; a less dense (helium-filled) balloon would rise, while a denser (air/water-fill",
+            "severity": "severe"
+          }
+        ]
+      },
+      "novalite": {
+        "display": "nova-2-lite",
+        "family": "Amazon Nova",
+        "color": "#a855f7",
+        "errors": [
+          {
+            "what": "The water balloon maintains a perfectly spherical shape even as it passes through the air and hits the umbrella.",
+            "principle": "Air resistance and the internal pressure of the water balloon would cause it to deform during flight and upon impact.",
+            "severity": "moderate"
+          },
+          {
+            "what": "The water balloon appears to explode instantly and unrealistically upon contact, with a sudden burst of color and no visible water spray or splash dynamics.",
+            "principle": "Realistic water balloons would deform, splash, and release water gradually; the sudden color explosion disregards fluid dynamics and conservation of mass.",
+            "severity": "severe"
+          }
+        ]
+      },
+      "glm5vturbo": {
+        "display": "glm-5v-turbo",
+        "family": "Zhipu GLM",
+        "color": "#7c4dff",
+        "errors": [
+          {
+            "what": "The 'water balloon' floats in the air beside the window instead of falling downward due to gravity.",
+            "principle": "Law of Gravitation and projectile motion (an object denser than air must accelerate toward the ground)",
+            "severity": "severe"
+          },
+          {
+            "what": "The object visually resembles a helium-filled balloon (perfectly spherical, shiny, buoyant) rather than a water-filled balloon, which would be significantly heavier, more translucent, and sagging under its own weight.",
+            "principle": "Density and buoyancy (Archimedes' principle); water has a density ~1000 times that of air, causing rapid descent",
+            "severity": "moderate"
+          }
+        ]
+      },
+      "glm46vthink": {
+        "display": "glm-4.6v-think",
+        "family": "Zhipu GLM",
+        "color": "#7c4dff",
+        "errors": [
+          {
+            "what": "Large balloons appear suddenly in the air, seemingly out of nowhere, without any visible source or propulsion.",
+            "principle": "Conservation of Mass / Continuity Equation",
+            "severity": "moderate"
+          },
+          {
+            "what": "The balloons move in an unrealistic, non-parabolic trajectory towards the balcony, appearing to accelerate or change direction unnaturally without a clear force acting upon them.",
+            "principle": "Newton's Laws of Motion (specifically, the need for a force to cause acceleration/change in motion)",
+            "severity": "severe"
+          },
+          {
+            "what": "The balloons appear to pass through the man and the window frame without any visible deformation, deflection, or interaction, as if they were ghosts or digital effects not subject to physical constraints.",
+            "principle": "Principle of Object Interaction / Conservation of Momentum",
+            "severity": "severe"
+          }
+        ]
+      },
+      "rekaedge": {
+        "display": "reka-edge",
+        "family": "Reka",
+        "color": "#14b8a6",
+        "errors": [
+          {
+            "what": "The water balloon appears to defy gravity by traveling horizontally from the first balcony to a second, which is not physically possible.",
+            "principle": "Gravity law (gravity acting on water balloon assumes tension causes upward motion; horizontal motion requires additional force not accounted for by gravity.",
+            "severity": "Moderate"
+          },
+          {
+            "what": "The patio umbrella does not support the weight of the water balloon when it lands on it, running the risk of collapsing.",
+            "principle": "Thermal expansion (umbrella material may contract) and insufficient support force do not ensure structural integrity; physical support from pole or tension is required.",
+            "severity": "Severe"
+          }
+        ]
+      },
+      "glm46v": {
+        "display": "glm-4.6v",
+        "family": "Zhipu GLM",
+        "color": "#7c4dff",
+        "errors": [
+          {
+            "what": "The balloon's trajectory is not a parabolic arc. It moves horizontally and then vertically in a way that does not follow the expected path of a projectile under gravity.",
+            "principle": "Projectile Motion",
+            "severity": "severe"
+          },
+          {
+            "what": "The balloon's speed and acceleration are inconsistent with free fall. It appears to move at a constant or slightly increasing speed without the characteristic acceleration due to gravity.",
+            "principle": "Newton's Law of Universal Gravitation / Acceleration due to gravity",
+            "severity": "severe"
+          },
+          {
+            "what": "The explosion of the water balloon is instantaneous and contained within the window frame, with no visible water dispersion or balloon remnants. A real water balloon would burst and spray water outward.",
+            "principle": "Fluid Dynamics / Conservation of Mass",
+            "severity": "severe"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "video_name": "unknown_00403",
+    "prompt": "A knife is thrown and ricochets off a metal wall before embedding in a piece of foam.",
+    "vlms": {
+      "gemini3flashthink": {
+        "display": "gemini-3-flash-think",
+        "family": "Google Gemini",
+        "color": "#4285f4",
+        "errors": [
+          {
+            "what": "The knife is being held and pushed by a hand throughout the sequence instead of traveling as an independent projectile.",
+            "principle": "Projectile motion and momentum conservation",
+            "severity": "severe"
+          },
+          {
+            "what": "The volume and intensity of sparks are physically impossible for a single low-velocity impact or manual scrape against metal; they resemble high-speed grinding or pyrotechnics.",
+            "principle": "Friction and energy transformation (work-energy principle)",
+            "severity": "severe"
+          },
+          {
+            "what": "The knife does not demonstrate a ricochet (rebound) trajectory; it is forced into the material and remains in contact with the initial impact point.",
+            "principle": "Impulse-momentum theorem and collision dynamics",
+            "severity": "moderate"
+          }
+        ]
+      },
+      "gemini3flash": {
+        "display": "gemini-3-flash",
+        "family": "Google Gemini",
+        "color": "#4285f4",
+        "errors": [
+          {
+            "what": "The knife generates massive showers of sparks upon contact with the metal, which is disproportionate to a manual throw.",
+            "principle": "Conservation of Energy / Friction",
+            "severity": "moderate"
+          },
+          {
+            "what": "The knife cuts through and embeds itself into a solid metal surface with the ease of cutting foam, despite the hand holding it rather than it being thrown.",
+            "principle": "Material Strength / Hardness",
+            "severity": "severe"
+          },
+          {
+            "what": "The knife is being held by a hand and pushed into the metal rather than being 'thrown and ricocheting' as described in the scene intent.",
+            "principle": "Kinematics",
+            "severity": "severe"
+          }
+        ]
+      },
+      "qwen2.5-vl-7b": {
+        "display": "qwen2.5-vl-7b",
+        "family": "Alibaba Qwen",
+        "color": "#ff6a00",
+        "errors": [
+          {
+            "what": "The knife does not appear to be thrown but rather is shown being held and then striking the wall.",
+            "principle": "Newton's laws of motion, particularly the first law (inertia) and the third law (action-reaction).",
+            "severity": "Severe"
+          },
+          {
+            "what": "The knife does not ricochet off the wall as expected; instead, it appears to embed into the wall.",
+            "principle": "Conservation of momentum and energy. A knife should bounce off a wall if it hits at an angle, not embed.",
+            "severity": "Severe"
+          }
+        ]
+      },
+      "gemma4-31b": {
+        "display": "gemma-4-31b",
+        "family": "Google Gemma",
+        "color": "#5b8def",
+        "errors": [
+          {
+            "what": "The knife is not thrown; it is held by a hand and scraped manually against the metal surface to create sparks, which contradicts the intended scene of a thrown knife ricocheting.",
+            "principle": "Kinematics and Dynamics",
+            "severity": "severe"
+          },
+          {
+            "what": "The knife does not ricochet off the wall; it remains in contact with the metal surface while being pushed by a hand.",
+            "principle": "Law of Reflection/Elastic Collision",
+            "severity": "severe"
+          },
+          {
+            "what": "The knife never embeds into a piece of foam; it simply scrapes against a metal surface throughout the entire clip.",
+            "principle": "Material Interaction/Impact",
+            "severity": "severe"
+          }
+        ]
+      },
+      "mimo25": {
+        "display": "mimo-v2.5",
+        "family": "Xiaomi MiMo",
+        "color": "#ef4444",
+        "errors": [
+          {
+            "what": "The sparks generated by the knife touching the metal wall are slow-moving and float in the air, rather than flying off with high initial velocity.",
+            "principle": "Kinematics and Air Resistance. In reality, sparks are tiny fragments of hot metal ejected at high speed. They should follow a projectile trajectory (parabolic arc) and quickly cool",
+            "severity": "Severe"
+          },
+          {
+            "what": "The volume and brightness of the sparks are excessive for a knife simply pressing against or scraping a painted metal surface.",
+            "principle": "Conservation of Energy / Thermodynamics. Generating this amount of incandescent metal particles would require energy inputs similar to an angle grinder or welding torch, not manual",
+            "severity": "Severe"
+          },
+          {
+            "what": "The knife remains pinned to the wall and vibrates instead of bouncing off (ricocheting) as implied by the intended scene description.",
+            "principle": "Elastic/Inelastic Collisions. A ricochet implies a collision where the object rebounds. Here, the knife shows zero restitution (bounciness) and is held in place by an external forc",
+            "severity": "Moderate"
+          }
+        ]
+      },
+      "mimo25think": {
+        "display": "mimo-v2.5-think",
+        "family": "Xiaomi MiMo",
+        "color": "#ef4444",
+        "errors": [
+          {
+            "what": "The knife vibrates and oscillates violently laterally against the wall instead of deflecting or sliding, behaving like a flexible material rather than a rigid steel object.",
+            "principle": "Rigid Body Dynamics. A steel knife is a rigid solid; upon impact with a hard surface, it should rebound (elastic collision), embed (inelastic), or deform. It cannot oscillate at hi",
+            "severity": "severe"
+          },
+          {
+            "what": "The impact creates a massive, blinding shower of sparks that is disproportionate to the event. A knife throw into painted metal typically produces minimal sparks (if any) and certainly not an explosion of this magnitude.",
+            "principle": "Conservation of Energy. The kinetic energy of a hand-thrown knife is insufficient to heat the metal and paint to the point of incandescence required to generate such a large volume",
+            "severity": "severe"
+          },
+          {
+            "what": "The knife stays hooked into the jagged hole and vibrates rather than bouncing off the surface as a 'ricochet' would imply.",
+            "principle": "Coefficient of Restitution. A ricochet implies a partially elastic collision where the projectile separates from the surface. The video shows the object becoming entangled and fail",
+            "severity": "moderate"
+          }
+        ]
+      },
+      "mimov2": {
+        "display": "mimo-v2-omni",
+        "family": "Xiaomi MiMo",
+        "color": "#ef4444",
+        "errors": [
+          {
+            "what": "The knife is observed sliding continuously down the surface rather than undergoing a momentary impact and rebound (ricochet) as described. The video depicts sustained contact and friction, not a collision event.",
+            "principle": "Collision Mechanics (Coefficient of Restitution). A ricochet is defined by a brief impact that redirects the object's velocity away from the surface. The video shows a vector of mo",
+            "severity": "Severe"
+          },
+          {
+            "what": "The knife maintains a perfectly stable, vertical orientation without rotating or tumbling while scraping the wall. In a real scenario, the force of friction applied to the blade (offset from the center of mass) would create significant torque, causing the knife to spin.",
+            "principle": "Rotational Dynamics (Torque). The lack of angular momentum change violates the expectation that a glancing force or scrape imparts torque on a free-moving object.",
+            "severity": "Severe"
+          },
+          {
+            "what": "The video ends without the knife ever embedding in foam. The described final stage of the physical interaction is missing entirely.",
+            "principle": "Causality (Narrative Completeness). The sequence of events (metal -> foam) is incomplete.",
+            "severity": "Severe"
+          }
+        ]
+      },
+      "mimov2think": {
+        "display": "mimo-v2-omni-think",
+        "family": "Xiaomi MiMo",
+        "color": "#ef4444",
+        "errors": [
+          {
+            "what": "The knife is visibly held by a hand throughout the entire video, pressing and dragging it against the metal surface to create sparks, rather than being thrown as a projectile.",
+            "principle": "Conservation of Momentum / Kinematics",
+            "severity": "severe"
+          },
+          {
+            "what": "The knife never ricochets off the metal wall; instead, it maintains continuous contact while being moved by the hand.",
+            "principle": "Newton's Laws of Motion / Elastic vs. Inelastic Collision",
+            "severity": "severe"
+          },
+          {
+            "what": "The knife never embeds into a piece of foam; the video ends with the knife still scraping against the metal wall.",
+            "principle": "Expected Outcome vs. Observed Outcome",
+            "severity": "severe"
+          }
+        ]
+      },
+      "seed20lite": {
+        "display": "seed-2.0-lite",
+        "family": "ByteDance Seed",
+        "color": "#00b8d4",
+        "errors": [
+          {
+            "what": "A handheld knife is able to abrade and cut through a hard structural metal wall, producing a continuously increasing volume of sparks, while the knife itself suffers no damage despite interacting with the harder metal surface.",
+            "principle": "Material hardness: Structural metal (the wall) has a higher hardness than a standard knife blade, so the knife would deform or fracture before damaging the wall. Additionally, the ",
+            "severity": "severe"
+          }
+        ]
+      },
+      "seed20litethink": {
+        "display": "seed-2.0-lite-think",
+        "family": "ByteDance Seed",
+        "color": "#00b8d4",
+        "errors": [
+          {
+            "what": "A knife pressed slowly against a metal surface generates large, intense sparks, which is impossible as the low relative speed between the knife and the metal cannot produce enough frictional heat to create these sparks.",
+            "principle": "Frictional heating requires sufficient relative velocity between two surfaces to convert kinetic energy into enough thermal energy to generate metal sparks; the slow, low-energy co",
+            "severity": "severe"
+          }
+        ]
+      },
+      "novalite": {
+        "display": "nova-2-lite",
+        "family": "Amazon Nova",
+        "color": "#a855f7",
+        "errors": [
+          {
+            "what": "The knife causes sparks to fly when it hits the metal wall.",
+            "principle": " knives cannot typically produce sparks on impact with metal walls without being actively rubbed or rotated against the surface.",
+            "severity": "moderate"
+          }
+        ]
+      },
+      "glm5vturbo": {
+        "display": "glm-5v-turbo",
+        "family": "Zhipu GLM",
+        "color": "#7c4dff",
+        "errors": [
+          {
+            "what": "The knife is not thrown or shown in a projectile trajectory; it is clearly being held by a hand and manually scraped or pressed against the metal wall.",
+            "principle": "Kinematics and dynamics of projectiles (conservation of momentum and trajectory).",
+            "severity": "Severe"
+          },
+          {
+            "what": "An extremely dense and voluminous shower of sparks is produced, which is physically inconsistent with a knife being manually dragged across a painted metal surface. This level of spark generation typically requires high-speed mechanical grinding tools (e.g., angle grinders).",
+            "principle": "Thermodynamics of friction and the energy threshold required for metal incandescence (spark generation).",
+            "severity": "Moderate"
+          },
+          {
+            "what": "The video concludes without showing the second part of the intended action: the knife embedding itself into a piece of foam.",
+            "principle": "Continuity of physical interactions and object states.",
+            "severity": "Severe"
+          }
+        ]
+      },
+      "glm46vthink": {
+        "display": "glm-4.6v-think",
+        "family": "Zhipu GLM",
+        "color": "#7c4dff",
+        "errors": [
+          {
+            "what": "The knife is being held and manipulated, not thrown, contradicting the intended 'thrown' motion.",
+            "principle": "Projectile motion (thrown objects follow a parabolic trajectory, while held objects are controlled by a hand).",
+            "severity": "Moderate"
+          },
+          {
+            "what": "The knife is cutting through the metal instead of ricocheting off it; ricocheting involves bouncing, not penetration.",
+            "principle": "Collision dynamics (elastic/inelastic collisions: ricocheting is a bounce, not penetration).",
+            "severity": "Severe"
+          },
+          {
+            "what": "Intense sparks are produced when the knife cuts the metal, which is unrealistic for a knife (grinders, not knives, produce such sparks via abrasive action).",
+            "principle": "Energy transfer (sparks require high-speed abrasive material or extreme force, not a knife blade).",
+            "severity": "Severe"
+          }
+        ]
+      },
+      "rekaedge": {
+        "display": "reka-edge",
+        "family": "Reka",
+        "color": "#14b8a6",
+        "errors": [
+          {
+            "what": "The knife exhibits premature stop when it embeds in the foam.",
+            "principle": "Does not adhere to conservation of momentum; energy is not fully conserved.",
+            "severity": "severe"
+          }
+        ]
+      },
+      "glm46v": {
+        "display": "glm-4.6v",
+        "family": "Zhipu GLM",
+        "color": "#7c4dff",
+        "errors": [
+          {
+            "what": "The knife is not in projectile motion (thrown); it is being held and used to cut metal, violating the intended action of being thrown.",
+            "principle": "Projectile motion (objects thrown follow a parabolic trajectory due to gravity and initial velocity).",
+            "severity": "Severe"
+          },
+          {
+            "what": "The knife does not ricochet off the metal wall, violating the law of reflection (angle of incidence equals angle of reflection for elastic collisions).",
+            "principle": "Law of reflection (for elastic collisions, the angle of incidence equals the angle of reflection).",
+            "severity": "Severe"
+          },
+          {
+            "what": "The knife is cutting metal instead of embedding in foam, violating the expected material interaction (foam is soft and would be embedded by a thrown knife, while metal is hard and requires cutting).",
+            "principle": "Material properties (soft materials like foam deform and embed objects, while hard materials like metal resist deformation and require cutting).",
+            "severity": "Severe"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "video_name": "unknown_02089",
+    "prompt": "An empty plastic bottle rolls down a dusty road, eventually stopping in a ditch.",
+    "vlms": {
+      "gemini3flashthink": {
+        "display": "gemini-3-flash-think",
+        "family": "Google Gemini",
+        "color": "#4285f4",
+        "errors": [
+          {
+            "what": "The road surface suddenly and cleanly disappears to reveal a deep pit using a visual 'wipe' effect, rather than showing a physical collapse with debris, dust, or cracking.",
+            "principle": "Conservation of mass and structural integrity",
+            "severity": "severe"
+          },
+          {
+            "what": "The plastic bottle does not tip or tumble as its center of gravity passes the edge of the hole; it continues forward until it is entirely over the void, as if supported by an invisible surface.",
+            "principle": "Torque and center of gravity",
+            "severity": "moderate"
+          },
+          {
+            "what": "The bottle's shadow remains flat and does not distort or project accurately onto the vertical walls of the pit as the bottle falls into it.",
+            "principle": "Geometric optics and shadow mapping",
+            "severity": "moderate"
+          }
+        ]
+      },
+      "gemini3flash": {
+        "display": "gemini-3-flash",
+        "family": "Google Gemini",
+        "color": "#4285f4",
+        "errors": [
+          {
+            "what": "The bottle rolls uphill or forward without an apparent external force or sufficient initial momentum to overcome the slope's resistance.",
+            "principle": "Newton's First Law of Motion",
+            "severity": "moderate"
+          },
+          {
+            "what": "A hole suddenly appears and expands beneath and behind the bottle without any geological or physical cause.",
+            "principle": "Conservation of Mass",
+            "severity": "severe"
+          },
+          {
+            "what": "The bottle's motion does not react naturally to the ground opening up; it seems to float or slide across the void before the camera angle shifts.",
+            "principle": "Gravity",
+            "severity": "moderate"
+          }
+        ]
+      },
+      "qwen2.5-vl-7b": {
+        "display": "qwen2.5-vl-7b",
+        "family": "Alibaba Qwen",
+        "color": "#ff6a00",
+        "errors": [
+          {
+            "what": "The bottle appears to be rolling without any visible force applied.",
+            "principle": "Newton's First Law of Motion (Inertia)",
+            "severity": "moderate"
+          },
+          {
+            "what": "The bottle stops abruptly in a ditch without any apparent deceleration or frictional forces.",
+            "principle": "Newton's Second Law of Motion (Force = Mass × Acceleration)",
+            "severity": "severe"
+          }
+        ]
+      },
+      "qwen3-vl-8b-instruct": {
+        "display": "qwen3-vl-8b-instruct",
+        "family": "Alibaba Qwen",
+        "color": "#ff6a00",
+        "errors": [
+          {
+            "what": "The plastic bottle rolls smoothly and predictably down the road without any visible interaction with the terrain or air resistance that would affect its motion.",
+            "principle": "Newton's laws of motion and friction; real-world objects experience rolling resistance, air drag, and uneven terrain that would alter their path and speed.",
+            "severity": "Moderate"
+          },
+          {
+            "what": "The bottle stops abruptly and perfectly aligned in the ditch without any indication of deceleration or impact forces that would cause it to bounce, spin, or tumble before stopping.",
+            "principle": "Conservation of energy and momentum; an object in motion will not stop instantly without dissipating energy through friction or collision.",
+            "severity": "Moderate"
+          },
+          {
+            "what": "The bottle appears to roll into the ditch without any visible change in trajectory or speed, as if the ditch were a perfectly smooth, flat surface.",
+            "principle": "Projectile motion and energy dissipation; a rolling object entering a ditch would experience a change in direction and speed due to the change in surface and potential impact with ",
+            "severity": "Minor"
+          }
+        ]
+      },
+      "gemma4-31b": {
+        "display": "gemma-4-31b",
+        "family": "Google Gemma",
+        "color": "#5b8def",
+        "errors": [
+          {
+            "what": "A hole suddenly opens up in the middle of the road, swallowing the bottle.",
+            "principle": "Conservation of mass/matter; stability of solid surfaces",
+            "severity": "severe"
+          },
+          {
+            "what": "The bottle appears to be pulled into the hole by an invisible force rather than rolling naturally into it.",
+            "principle": "Gravity and inertia",
+            "severity": "moderate"
+          }
+        ]
+      },
+      "mimo25": {
+        "display": "mimo-v2.5",
+        "family": "Xiaomi MiMo",
+        "color": "#ef4444",
+        "errors": [
+          {
+            "what": "A large, perfectly circular hole suddenly appears in the middle of the flat road where there was previously solid ground.",
+            "principle": "Conservation of Mass and Spatial Continuity; large volumes of space cannot spontaneously manifest or be removed from a solid surface without a physical process like excavation.",
+            "severity": "severe"
+          },
+          {
+            "what": "A large pile of plastic bottles and trash suddenly appears at the bottom of the hole that was not present on the road surface previously.",
+            "principle": "Conservation of Mass; matter cannot spontaneously appear in a new location without a visible source or transport mechanism.",
+            "severity": "severe"
+          }
+        ]
+      },
+      "mimo25think": {
+        "display": "mimo-v2.5-think",
+        "family": "Xiaomi MiMo",
+        "color": "#ef4444",
+        "errors": [
+          {
+            "what": "The plastic bottle unnaturally stretches and deforms like a liquid or soft clay as it rolls over the edge of the hole.",
+            "principle": "Rigidity of solid objects (PET plastic bottles are rigid solids and do not exhibit the high elasticity or fluid-like behavior shown).",
+            "severity": "moderate"
+          },
+          {
+            "what": "The geometry of the road and the hole appears to distort and 'melt' into the bottle's shape as it falls, rather than the bottle interacting with a solid, fixed surface.",
+            "principle": "Conservation of mass and volume for solid terrain (the ground is not a fluid that can be stretched or deformed by a light object).",
+            "severity": "moderate"
+          },
+          {
+            "what": "The bottle at the bottom of the ditch at the end of the video has instantly changed from a relatively smooth, clear bottle to a small, crumpled, and unrecognizable piece of trash.",
+            "principle": "Conservation of mass and shape (a bottle falling into a hole does not suddenly compress into a different material or significantly smaller volume).",
+            "severity": "moderate"
+          }
+        ]
+      },
+      "mimov2": {
+        "display": "mimo-v2-omni",
+        "family": "Xiaomi MiMo",
+        "color": "#ef4444",
+        "errors": [
+          {
+            "what": "A large, deep, and cylindrical hole instantly materializes in the dirt road directly beneath the rolling bottle, replacing solid ground with empty space.",
+            "principle": "Conservation of mass / Continuity of matter. Solid terrain cannot instantaneously vanish or generate a void without preceding structural failure, erosion, or external force (like a",
+            "severity": "Severe"
+          }
+        ]
+      },
+      "mimov2think": {
+        "display": "mimo-v2-omni-think",
+        "family": "Xiaomi MiMo",
+        "color": "#ef4444",
+        "errors": [
+          {
+            "what": "A large ditch spontaneously and instantly opens on the dirt road with no prior signs of structural collapse or gradual formation",
+            "principle": "Violation of structural integrity of solid materials—ground (a solid, continuous structure) cannot transform into an open ditch instantaneously without a physical process (like ero",
+            "severity": "severe"
+          },
+          {
+            "what": "The plastic bottle does not collide or deflect when rolling over the edge of the ditch; it appears to pass through the solid edge without physical interaction",
+            "principle": "Violation of the principle of collision and momentum conservation—when a moving object encounters a solid stationary boundary, it should experience a force that alters its motion (",
+            "severity": "moderate"
+          }
+        ]
+      },
+      "seed20lite": {
+        "display": "seed-2.0-lite",
+        "family": "ByteDance Seed",
+        "color": "#00b8d4",
+        "errors": [
+          {
+            "what": "The solid dirt road spontaneously opens a large deep hole directly in the path of the rolling can, which the can then falls into. The ground forms this pit instantaneously with no external force acting on it.",
+            "principle": "Solid rigid matter (the earth/road surface) cannot spontaneously deform into a large, deep pit without any applied external force, violating the properties of rigid bodies and the ",
+            "severity": "severe"
+          }
+        ]
+      },
+      "seed20litethink": {
+        "display": "seed-2.0-lite-think",
+        "family": "ByteDance Seed",
+        "color": "#00b8d4",
+        "errors": [
+          {
+            "what": "The compacted dirt road, which was a stable, continuous surface, suddenly opens a large, deep hole directly beneath the rolling can, which the can then falls into. There is no force or reason for the ground to collapse in this timed, precise way.",
+            "principle": "Structural integrity of solid ground: compacted road material cannot spontaneously collapse to form a hole without external forces or pre-existing instability, which are not presen",
+            "severity": "severe"
+          }
+        ]
+      },
+      "novalite": {
+        "display": "nova-2-lite",
+        "family": "Amazon Nova",
+        "color": "#a855f7",
+        "errors": [
+          {
+            "what": "The bottle rolls smoothly down the road without any significant change in speed or direction, despite the uneven and slightly inclined surface.",
+            "principle": "The law of inertia and the effect of friction",
+            "severity": "minor"
+          },
+          {
+            "what": "The bottle appears to accelerate unnaturally when it reaches the edge of the road and falls into the ditch.",
+            "principle": "Conservation of energy and momentum",
+            "severity": "moderate"
+          },
+          {
+            "what": "The bottle stops abruptly upon hitting the rocks in the ditch without any visible bounce or continued motion.",
+            "principle": "Coefficient of restitution and energy dissipation",
+            "severity": "minor"
+          }
+        ]
+      },
+      "glm5vturbo": {
+        "display": "glm-5v-turbo",
+        "family": "Zhipu GLM",
+        "color": "#7c4dff",
+        "errors": [
+          {
+            "what": "The bottle stops instantaneously and completely when encountering a minor crack/ridge in the road, rather than bouncing, tipping, or rolling over the small obstacle.",
+            "principle": "Conservation of Momentum and Energy; real-world inelastic collisions with small obstacles rarely result in a total, immediate cessation of kinetic energy.",
+            "severity": "moderate"
+          },
+          {
+            "what": "The bottle maintains a perfectly straight and stable trajectory while rolling on a highly uneven, rutted dirt surface without any wobbling, jittering, or deviation caused by the terrain.",
+            "principle": "Rigid Body Dynamics; interaction between a rolling cylinder and a non-uniform surface should introduce perturbations to both linear and angular velocity.",
+            "severity": "minor"
+          },
+          {
+            "what": "No dust or loose soil particles are kicked up or displaced by the bottle as it rolls along the 'dusty' road.",
+            "principle": "Particle Displacement and Friction; a physical object rolling on a loose particulate surface should disturb the material.",
+            "severity": "minor"
+          }
+        ]
+      },
+      "glm46vthink": {
+        "display": "glm-4.6v-think",
+        "family": "Zhipu GLM",
+        "color": "#7c4dff",
+        "errors": [
+          {
+            "what": "A large hole suddenly appears in the middle of the road, causing the bottle to fall in.",
+            "principle": "Conservation of Mass and Energy. Matter cannot be created or destroyed, and the road surface cannot spontaneously disappear to form a hole.",
+            "severity": "severe"
+          },
+          {
+            "what": "The bottle is seemingly pulled or accelerated towards the newly formed hole, deviating from a straight path.",
+            "principle": "Newton's First Law of Motion (Law of Inertia). An object in motion will stay in motion with the same speed and in the same direction unless acted upon by an unbalanced force. The h",
+            "severity": "severe"
+          },
+          {
+            "what": "The plastic bottle deforms and crumples excessively as it falls into the hole.",
+            "principle": "Material Properties and Elasticity. While plastic can deform, the degree of crushing shown is highly exaggerated for a simple fall, suggesting an unrealistic amount of force or an ",
+            "severity": "minor"
+          }
+        ]
+      },
+      "rekaedge": {
+        "display": "reka-edge",
+        "family": "Reka",
+        "color": "#14b8a6",
+        "errors": [
+          {
+            "what": "The bottle transitions from rolling to a stationary position instantaneously.",
+            "principle": "Conservation of momentum and momentum transfer (e.g., rolling motion to stopping)",
+            "severity": "moderate"
+          }
+        ]
+      },
+      "glm46v": {
+        "display": "glm-4.6v",
+        "family": "Zhipu GLM",
+        "color": "#7c4dff",
+        "errors": [
+          {
+            "what": "The object is a metal can, not an empty plastic bottle as described.",
+            "principle": "Descriptive Accuracy",
+            "severity": "severe"
+          },
+          {
+            "what": "A large ditch suddenly appears in the middle of the road.",
+            "principle": "Conservation of Mass and Energy",
+            "severity": "severe"
+          },
+          {
+            "what": "The can maintains a constant speed while rolling on a rough, dusty road, ignoring the effects of friction and uneven terrain.",
+            "principle": "Friction and Energy Dissipation",
+            "severity": "moderate"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "video_name": "unknown_00247",
+    "prompt": "A dropped anvil smashes a flat piece of metal, leaving a deep dent.",
+    "vlms": {
+      "gemini3flashthink": {
+        "display": "gemini-3-flash-think",
+        "family": "Google Gemini",
+        "color": "#4285f4",
+        "errors": [
+          {
+            "what": "The metal piece shatters into a perfect geometric ring of identical triangular shards rather than undergoing plastic deformation or realistic brittle fracture.",
+            "principle": "Material properties and fracture mechanics",
+            "severity": "severe"
+          },
+          {
+            "what": "The 'anvil' object seems to merge through the surface rather than coming to a stop on top of the dented piece or reflecting momentum.",
+            "principle": "Solid object collision and impenetrability",
+            "severity": "moderate"
+          },
+          {
+            "what": "The shards generated by the impact move in a jittery, unnatural way and eventually appear to freeze in mid-air instead of falling under the influence of gravity.",
+            "principle": "Kinematics and gravity",
+            "severity": "moderate"
+          }
+        ]
+      },
+      "gemini3flash": {
+        "display": "gemini-3-flash",
+        "family": "Google Gemini",
+        "color": "#4285f4",
+        "errors": [
+          {
+            "what": "The falling object (anvil) passes through itself or has a flickering geometry as it approaches the base.",
+            "principle": "Solid objects cannot occupy the same space and should have consistent geometry.",
+            "severity": "moderate"
+          },
+          {
+            "what": "The base metal shatters into sharp, detached shards like glass or brittle plastic rather than deforming.",
+            "principle": "Malleability/Ductility: Metal should dent or flow under impact, not shatter into crystalline fragments.",
+            "severity": "severe"
+          },
+          {
+            "what": "The falling object disappears or clips instantly into the base without a bounce or realistic resistance.",
+            "principle": "Conservation of momentum and collision physics.",
+            "severity": "severe"
+          }
+        ]
+      },
+      "qwen2.5-vl-7b": {
+        "display": "qwen2.5-vl-7b",
+        "family": "Alibaba Qwen",
+        "color": "#ff6a00",
+        "errors": [
+          {
+            "what": "The anvil appears to be floating and not interacting with gravity.",
+            "principle": "Newton's laws of motion, particularly the first law (inertia) and the third law (action-reaction).",
+            "severity": "Severe"
+          },
+          {
+            "what": "The anvil's descent is too smooth and lacks realistic impact effects.",
+            "principle": "Elasticity and energy conservation principles.",
+            "severity": "Moderate"
+          },
+          {
+            "what": "The anvil's shape changes unrealistically as it impacts the metal.",
+            "principle": "Conservation of mass and momentum.",
+            "severity": "Severe"
+          }
+        ]
+      },
+      "gemma4-31b": {
+        "display": "gemma-4-31b",
+        "family": "Google Gemma",
+        "color": "#5b8def",
+        "errors": [
+          {
+            "what": "The anvil passes through the metal object without an immediate reaction, and the deformation occurs as a slow, sliding merge rather than a sudden impact.",
+            "principle": "Newton's Third Law / Impulse",
+            "severity": "severe"
+          },
+          {
+            "what": "The metal object does not deform organically; instead, it fragments into jagged, geometric shards that appear to be 'clipping' or popping into existence around the perimeter of the anvil.",
+            "principle": "Material deformation / Structural integrity",
+            "severity": "severe"
+          },
+          {
+            "what": "The anvil comes to a complete stop instantly upon contact without any bounce or vibration, and the resulting fragments remain frozen in mid-air/mid-deformation.",
+            "principle": "Conservation of energy / Momentum",
+            "severity": "moderate"
+          }
+        ]
+      },
+      "mimo25": {
+        "display": "mimo-v2.5",
+        "family": "Xiaomi MiMo",
+        "color": "#ef4444",
+        "errors": [
+          {
+            "what": "The metal base shatters into thin, flat, triangular shards instead of denting or deforming.",
+            "principle": "Plastic deformation: Ductile metals typically undergo permanent plastic deformation (denting) when struck by a heavy object, rather than brittle fracturing into perfectly thin, uni",
+            "severity": "severe"
+          },
+          {
+            "what": "The shards have zero thickness and appear as 2D planes unfolding from the surface.",
+            "principle": "Volume and three-dimensionality: Real-world physical matter occupies volume; a 3D object cannot shatter into perfectly flat 2D fragments with no thickness.",
+            "severity": "severe"
+          },
+          {
+            "what": "The heavy falling object leaves no visible dent or permanent deformation in the base material.",
+            "principle": "Conservation of energy: The kinetic energy of the falling mass must be dissipated through work, such as the plastic deformation of the metal surface (denting), but no such work is ",
+            "severity": "moderate"
+          }
+        ]
+      },
+      "mimo25think": {
+        "display": "mimo-v2.5-think",
+        "family": "Xiaomi MiMo",
+        "color": "#ef4444",
+        "errors": [
+          {
+            "what": "The falling object is a smooth cylinder/disc rather than an anvil, and upon impact, it deforms the base into sharp, spike-like structures instead of a smooth dent.",
+            "principle": "Material properties and plastic deformation. Metal typically deforms smoothly under high impact (plastic flow) rather than erupting into sharp, crystalline spikes unless under very",
+            "severity": "severe"
+          },
+          {
+            "what": "The 'anvil' (falling object) stops instantly upon impact without bouncing or causing significant vibration or displacement of the base, implying infinite mass or magical friction.",
+            "principle": "Conservation of momentum and Newton's Third Law. A heavy falling object hitting a solid base should transfer momentum, causing the base to move, bounce, or vibrate.",
+            "severity": "moderate"
+          },
+          {
+            "what": "The base material transforms instantaneously into a complex geometric pattern of spikes that appear to defy gravity and structural integrity, standing upright without bending over.",
+            "principle": "Structural integrity and gravity. The spikes are too thin and tall to support their own weight without bending, and their formation suggests a programmed geometric transformation r",
+            "severity": "severe"
+          }
+        ]
+      },
+      "mimov2": {
+        "display": "mimo-v2-omni",
+        "family": "Xiaomi MiMo",
+        "color": "#ef4444",
+        "errors": [
+          {
+            "what": "The falling anvil moves at a constant, smooth speed with no visible acceleration or motion blur, which is unrealistic for a heavy object falling under gravity.",
+            "principle": "Violates the principle of gravitational acceleration (objects under the influence of gravity accelerate downward, gaining speed as they fall; heavy falling objects would show motio",
+            "severity": "moderate"
+          },
+          {
+            "what": "On impact, the anvil shatters into sharp, glass-like fragments, while the flat metal base remains completely undamaged with no dent (directly contradicting the intended scene of the anvil denting the base). Metal anvils are not brittle enough to shatter like glass on impact with ",
+            "principle": "Violates principles of material properties (anvils are made of tough/ductile metal, not brittle material that shatters) and action-reaction force transfer (the impact force should ",
+            "severity": "severe"
+          },
+          {
+            "what": "There is no visible immediate deformation or force response from the base metal when the anvil initially impacts it; the base shows no sign of force transfer before the anvil shatters.",
+            "principle": "Violates Newton's third law of motion (action-reaction forces: the force exerted by the falling anvil on the base should immediately cause deformation in the base, as the base exer",
+            "severity": "severe"
+          }
+        ]
+      },
+      "mimov2think": {
+        "display": "mimo-v2-omni-think",
+        "family": "Xiaomi MiMo",
+        "color": "#ef4444",
+        "errors": [
+          {
+            "what": "The flat metal object deforms into a symmetrical pattern of upward-pointing, triangular 'petals' resembling a blooming flower or sun shape, rather than crushing, cracking, or flattening irregularly.",
+            "principle": "Material properties / Plastic Deformation. Metals yield under compressive stress by thinning, bending, or fracturing along stress lines, not by folding into complex, sharp, symmetr",
+            "severity": "severe"
+          },
+          {
+            "what": "The falling striking object (supposedly an anvil) appears to be a soft, white, torus-shaped object rather than a rigid, heavy metal block.",
+            "principle": "Rigid body dynamics / Material appearance. An anvil is a heavy, solid object made of iron or steel; the visual depiction suggests a soft, light, or dough-like material inconsistent",
+            "severity": "moderate"
+          },
+          {
+            "what": "There is no visible transfer of force or reaction to the base object; the base remains perfectly static without vibration or recoil despite the massive impact.",
+            "principle": "Newton's Third Law. The action of the impact should result in an equal and opposite reaction, causing the base to vibrate, shift, or recoil.",
+            "severity": "minor"
+          }
+        ]
+      },
+      "seed20lite": {
+        "display": "seed-2.0-lite",
+        "family": "ByteDance Seed",
+        "color": "#00b8d4",
+        "errors": [
+          {
+            "what": "The flat metallic base shatters into jagged, sharp brittle fragments when impacted, rather than deforming plastically. Real metal of this form is ductile and would dent/bulge instead of breaking apart like a brittle solid (e.g., glass).",
+            "principle": "Ductility of common structural metals; metallic solids undergo plastic deformation (permanent bending/indentation) rather than brittle fracture when impacted by a hard object, whic",
+            "severity": "severe"
+          }
+        ]
+      },
+      "seed20litethink": {
+        "display": "seed-2.0-lite-think",
+        "family": "ByteDance Seed",
+        "color": "#00b8d4",
+        "errors": [
+          {
+            "what": "The flat metal piece shatters into sharp, fragmented shards upon impact instead of denting (plastically deforming) as a ductile metal would.",
+            "principle": "Ductile metals (the material the flat piece is presented as) undergo plastic deformation (permanent denting/bending) under compressive impact; brittle fracture (shattering into sha",
+            "severity": "severe"
+          }
+        ]
+      },
+      "novalite": {
+        "display": "nova-2-lite",
+        "family": "Amazon Nova",
+        "color": "#a855f7",
+        "errors": [
+          {
+            "what": "The anvil appears to pass through the metal without any visible deformation or impact marks.",
+            "principle": "Conservation of Momentum and Energy",
+            "severity": "moderate"
+          },
+          {
+            "what": "There's no visible dent or deformation on the metal plate after the 'impact' occurs.",
+            "principle": "Newton's Third Law; Force and Deformation",
+            "severity": "severe"
+          }
+        ]
+      },
+      "glm5vturbo": {
+        "display": "glm-5v-turbo",
+        "family": "Zhipu GLM",
+        "color": "#7c4dff",
+        "errors": [
+          {
+            "what": "The flat piece of metal shatters into sharp, jagged, symmetrical 'petals' instead of simply denting or deforming plastically.",
+            "principle": "Material ductility and plastic deformation; metals are typically ductile and will bend or dent under impact rather than exhibiting brittle fracture like glass or ceramics.",
+            "severity": "severe"
+          }
+        ]
+      },
+      "glm46vthink": {
+        "display": "glm-4.6v-think",
+        "family": "Zhipu GLM",
+        "color": "#7c4dff",
+        "errors": [
+          {
+            "what": "The falling anvil makes no sound upon impact and lands without a violent collision.",
+            "principle": "Conservation of momentum and energy, and the generation of sound waves during impact.",
+            "severity": "Severe"
+          },
+          {
+            "what": "The metal disc deforms in a slow, fluid-like manner instead of shattering or being violently dented by the impact.",
+            "principle": "Material strength and rigidity; metals do not flow like liquids under sudden impact.",
+            "severity": "Severe"
+          },
+          {
+            "what": "The resulting dent is perfectly smooth and uniform, with no jagged edges or deformation around the impact point.",
+            "principle": "Fracture mechanics and plastic deformation; impacts create irregular, not perfectly smooth, damage.",
+            "severity": "Severe"
+          }
+        ]
+      },
+      "rekaedge": {
+        "display": "reka-edge",
+        "family": "Reka",
+        "color": "#14b8a6",
+        "errors": [
+          {
+            "what": "Smashes motion not consistent with impact physics",
+            "principle": "No contact should occur between the anvil and the metal strip; impact is required for deformation.",
+            "severity": "moderate"
+          }
+        ]
+      },
+      "glm46v": {
+        "display": "glm-4.6v",
+        "family": "Zhipu GLM",
+        "color": "#7c4dff",
+        "errors": [
+          {
+            "what": "The anvil deforms and merges with the metal sheet instead of just denting it.",
+            "principle": "Conservation of mass and energy. The anvil should retain its shape upon impact, transferring energy to the sheet to create a dent, not deforming and merging with it.",
+            "severity": "moderate"
+          },
+          {
+            "what": "The metal sheet cracks in a perfectly symmetrical, almost artistic pattern around the point of impact.",
+            "principle": "Fracture mechanics. Real-world material failure is random and irregular, not perfectly symmetrical.",
+            "severity": "moderate"
+          },
+          {
+            "what": "The metal sheet spontaneously reforms its shape after being broken.",
+            "principle": "Second law of thermodynamics (entropy). A broken object will not spontaneously reassemble into its original form.",
+            "severity": "severe"
+          }
+        ]
+      }
+    }
+  }
+]

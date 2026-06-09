@@ -1,0 +1,1079 @@
+{
+  "gemini3flashthink": {
+    "display": "gemini-3-flash-think",
+    "family": "Google Gemini",
+    "color": "#4285f4",
+    "phygen_sp": 0.3458935487507189,
+    "seed_dims": [
+      {
+        "name": "object_dynamics",
+        "definition": "Errors related to the motion, forces, and interactions of solid objects, including incorrect trajectories, collisions, gravity, momentum, friction, and impenetrability.",
+        "count": 268
+      },
+      {
+        "name": "conservation_and_causality",
+        "definition": "Errors violating fundamental principles of existence, identity, and logical sequence, such as objects appearing, disappearing, duplicating, morphing, or effects preceding their causes.",
+        "count": 58
+      },
+      {
+        "name": "material_properties",
+        "definition": "Errors concerning the intrinsic physical characteristics of materials, such as their rigidity, elasticity, hardness, strength, and deformation under stress.",
+        "count": 57
+      },
+      {
+        "name": "fluid_dynamics",
+        "definition": "Errors in the behavior of liquids and gases, including incorrect flow, splashes, ripples, waves, buoyancy, drag, and surface tension.",
+        "count": 45
+      },
+      {
+        "name": "optics",
+        "definition": "Errors related to the behavior of light, such as incorrect shadows, reflections, refraction, or color consistency.",
+        "count": 14
+      },
+      {
+        "name": "thermodynamics",
+        "definition": "Errors involving heat, temperature, and phase changes, such as incorrect burning, melting, evaporation, or generation of steam and sparks.",
+        "count": 13
+      }
+    ],
+    "refined_dims": [
+      {
+        "name": "object_dynamics",
+        "definition": "Errors related to the motion, forces, and interactions of solid objects, including incorrect trajectories, collisions, gravity, momentum, friction, and impenetrability.",
+        "beta_std": -0.5417619129575193,
+        "spearman_dim": -0.4477520309341335,
+        "sign_consistency": 1.0,
+        "verdict": "PREDICTIVE"
+      },
+      {
+        "name": "conservation_and_causality",
+        "definition": "Errors violating fundamental principles of existence, identity, and logical sequence, such as objects appearing, disappearing, duplicating, morphing, or effects preceding their causes.",
+        "beta_std": -0.06553975598552214,
+        "spearman_dim": -0.37368656262239364,
+        "sign_consistency": 0.6,
+        "verdict": "WEAK"
+      },
+      {
+        "name": "material_properties",
+        "definition": "Errors concerning the intrinsic physical characteristics of materials, such as their rigidity, elasticity, hardness, strength, and deformation under stress.",
+        "beta_std": -0.2242562817974751,
+        "spearman_dim": -0.3713387470786471,
+        "sign_consistency": 1.0,
+        "verdict": "PREDICTIVE"
+      },
+      {
+        "name": "fluid_dynamics",
+        "definition": "Errors in the behavior of liquids and gases, including incorrect flow, splashes, ripples, waves, buoyancy, drag, and surface tension.",
+        "beta_std": 0.23060438529924668,
+        "spearman_dim": 0.16388978583543334,
+        "sign_consistency": 1.0,
+        "verdict": "PREDICTIVE"
+      },
+      {
+        "name": "optics",
+        "definition": "Errors related to the behavior of light, such as incorrect shadows, reflections, refraction, or color consistency.",
+        "beta_std": -0.20996624174037723,
+        "spearman_dim": -0.3726152588224105,
+        "sign_consistency": 1.0,
+        "verdict": "PREDICTIVE"
+      },
+      {
+        "name": "thermodynamics",
+        "definition": "Errors involving heat, temperature, and phase changes, such as incorrect burning, melting, evaporation, or generation of steam and sparks.",
+        "beta_std": -0.18614733868660366,
+        "spearman_dim": -0.202020202020202,
+        "sign_consistency": 1.0,
+        "verdict": "PREDICTIVE"
+      },
+      {
+        "name": "biomechanics",
+        "definition": "Errors in the motion, articulation, and deformation of living creatures or complex articulated systems, including unnatural poses, lack of secondary motion (e.g., breathing), or impossible joint movements.",
+        "beta_std": 0.2373825988967638,
+        "spearman_dim": -0.03749624715492833,
+        "sign_consistency": 1.0,
+        "verdict": "NOISE"
+      }
+    ],
+    "refined_n_dims": 7,
+    "n_effective_dims": 4,
+    "halo": 0.3406318663192959,
+    "dim_specificity_gain": 0.14316654840589627,
+    "stop_reason": "no_improvement"
+  },
+  "gemini3flash": {
+    "display": "gemini-3-flash",
+    "family": "Google Gemini",
+    "color": "#4285f4",
+    "phygen_sp": 0.29342911486731554,
+    "seed_dims": [
+      {
+        "name": "dynamics_and_kinematics",
+        "definition": "Errors violating the principles of motion, forces, energy, and momentum, including incorrect trajectories, gravity defiance, flawed collisions (impenetrability), and causality breaches.",
+        "count": 379
+      },
+      {
+        "name": "object_coherence",
+        "definition": "Errors where objects or entities fail to maintain their physical existence, form, or mass consistently over time, including vanishing, spontaneous appearance, morphing, and anatomical inconsistencies.",
+        "count": 119
+      },
+      {
+        "name": "material_properties",
+        "definition": "Errors concerning the intrinsic physical characteristics of materials, such as their rigidity, elasticity, hardness, fracture patterns, or fluid-like behavior.",
+        "count": 35
+      },
+      {
+        "name": "optics",
+        "definition": "Errors involving the behavior and properties of light, including incorrect shadows, reflections, transparency, colors, or perspective.",
+        "count": 22
+      }
+    ],
+    "refined_dims": [
+      {
+        "name": "object_coherence",
+        "definition": "Errors where objects or entities fail to maintain their physical existence, form, or mass consistently over time, including vanishing, spontaneous appearance, morphing, and anatomical inconsistencies.",
+        "beta_std": -0.2905066370576296,
+        "spearman_dim": -0.4324663745645641,
+        "sign_consistency": 1.0,
+        "verdict": "PREDICTIVE"
+      },
+      {
+        "name": "material_properties",
+        "definition": "Errors concerning the intrinsic substance of an object or fluid, such as its state of matter (solid, liquid, gas), density, viscosity, or thermal properties, when it behaves inconsistently with its apparent nature.",
+        "beta_std": 0.12042966357424126,
+        "spearman_dim": -0.37922828023945654,
+        "sign_consistency": 1.0,
+        "verdict": "PREDICTIVE"
+      },
+      {
+        "name": "optics",
+        "definition": "Errors involving the behavior and properties of light, including incorrect shadows, reflections, transparency, colors, or perspective.",
+        "beta_std": -0.38480657810321917,
+        "spearman_dim": -0.3942869796140322,
+        "sign_consistency": 1.0,
+        "verdict": "PREDICTIVE"
+      },
+      {
+        "name": "kinematics_and_dynamics",
+        "definition": "Errors violating principles of motion, including incorrect trajectories, velocity, acceleration, momentum, and energy, as well as defiance of forces like gravity.",
+        "beta_std": -0.7832627451193217,
+        "spearman_dim": -0.4477103491124671,
+        "sign_consistency": 1.0,
+        "verdict": "PREDICTIVE"
+      },
+      {
+        "name": "object_interaction",
+        "definition": "Errors in how objects, fluids, or particles interact at their boundaries, including flawed collisions (impenetrability, incorrect response), friction, pressure, and surface tension effects.",
+        "beta_std": 0.342513986224821,
+        "spearman_dim": -0.38372576586655416,
+        "sign_consistency": 1.0,
+        "verdict": "PREDICTIVE"
+      }
+    ],
+    "refined_n_dims": 5,
+    "n_effective_dims": 2,
+    "halo": 0.4559220825127052,
+    "dim_specificity_gain": -0.026475423409321852,
+    "stop_reason": "max_rounds"
+  },
+  "qwen2.5-vl-7b": {
+    "display": "qwen2.5-vl-7b",
+    "family": "Alibaba Qwen",
+    "color": "#ff6a00",
+    "phygen_sp": 0.31719307459700985,
+    "seed_dims": [
+      {
+        "name": "mechanics",
+        "definition": "Errors related to the motion of objects, including forces, gravity, momentum, friction, collisions, and trajectories.",
+        "count": 104
+      },
+      {
+        "name": "material_properties",
+        "definition": "Errors related to the intrinsic characteristics of substances, such as rigidity, elasticity, plasticity, fracture, and the behavior of granular surfaces.",
+        "count": 26
+      },
+      {
+        "name": "fluid_dynamics",
+        "definition": "Errors related to the behavior of liquids and gases, including splashes, waves, smoke, airflow, and granular flow.",
+        "count": 15
+      }
+    ],
+    "refined_dims": [
+      {
+        "name": "mechanics",
+        "definition": "Errors related to the motion of objects, including forces, gravity, momentum, friction, collisions, and trajectories.",
+        "beta_std": -0.8004247919039429,
+        "spearman_dim": -0.40749373433958697,
+        "sign_consistency": 1.0,
+        "verdict": "PREDICTIVE"
+      },
+      {
+        "name": "material_properties",
+        "definition": "Errors in how an object's material responds to forces or contact, including its rigidity, elasticity, plasticity, fracture, or surface deformation.",
+        "beta_std": -0.417194462311716,
+        "spearman_dim": -0.33567897975565036,
+        "sign_consistency": 1.0,
+        "verdict": "PREDICTIVE"
+      },
+      {
+        "name": "fluid_dynamics",
+        "definition": "Errors related to the behavior of liquids and gases, including splashes, waves, smoke, airflow, and granular flow.",
+        "beta_std": 0.06930223194734049,
+        "spearman_dim": 0.07747247335011404,
+        "sign_consistency": 0.8,
+        "verdict": "NOISE"
+      }
+    ],
+    "refined_n_dims": 3,
+    "n_effective_dims": 3,
+    "halo": 0.315154184053825,
+    "dim_specificity_gain": 0.06828521534199344,
+    "stop_reason": "no_improvement"
+  },
+  "qwen3-vl-8b-instruct": {
+    "display": "qwen3-vl-8b-instruct",
+    "family": "Alibaba Qwen",
+    "color": "#ff6a00",
+    "phygen_sp": 0.30744228245368915,
+    "seed_dims": [
+      {
+        "name": "mechanics",
+        "definition": "Errors related to the motion of objects, including their trajectory, inertia, momentum, and response to forces like gravity, friction, and collisions.",
+        "count": 143
+      },
+      {
+        "name": "material_properties",
+        "definition": "Errors concerning the intrinsic behavior of substances, including their rigidity, elasticity, deformation, and fluid dynamics (e.g., viscosity, splashes, smoke plumes).",
+        "count": 42
+      },
+      {
+        "name": "chemistry",
+        "definition": "Errors related to chemical reactions and their requirements, primarily focusing on combustion and extinguishment.",
+        "count": 8
+      }
+    ],
+    "refined_dims": [
+      {
+        "name": "mechanics",
+        "definition": "Errors related to the motion of objects, including their trajectory, inertia, momentum, and response to forces like gravity, friction, and collisions.",
+        "beta_std": -1.1580381985911334,
+        "spearman_dim": -0.3977359506972305,
+        "sign_consistency": 1.0,
+        "verdict": "PREDICTIVE"
+      },
+      {
+        "name": "material_properties",
+        "definition": "Errors concerning the intrinsic behavior of substances, including their rigidity, elasticity, deformation, and fluid dynamics (e.g., viscosity, splashes, smoke plumes).",
+        "beta_std": -0.13618883831236778,
+        "spearman_dim": -0.241039774127781,
+        "sign_consistency": 0.8,
+        "verdict": "PREDICTIVE"
+      },
+      {
+        "name": "chemistry",
+        "definition": "Errors related to chemical reactions and their requirements, primarily focusing on combustion and extinguishment.",
+        "beta_std": -0.2625914624104678,
+        "spearman_dim": -0.14213381090374028,
+        "sign_consistency": 0.8,
+        "verdict": "PREDICTIVE"
+      },
+      {
+        "name": "conservation_and_transformation",
+        "definition": "Errors related to the violation of conservation of mass or matter, such as objects appearing from nothing, disappearing, or changing size/amount without a corresponding physical process of addition or removal.",
+        "beta_std": 0.0,
+        "spearman_dim": 0.0,
+        "sign_consistency": 1.0,
+        "verdict": "NOISE"
+      }
+    ],
+    "refined_n_dims": 4,
+    "n_effective_dims": 2,
+    "halo": 0.3642505078096879,
+    "dim_specificity_gain": 0.010935456244065167,
+    "stop_reason": "no_improvement"
+  },
+  "gemma4-31b": {
+    "display": "gemma-4-31b",
+    "family": "Google Gemma",
+    "color": "#5b8def",
+    "phygen_sp": 0.28487988450825846,
+    "seed_dims": [
+      {
+        "name": "mechanics",
+        "definition": "Errors related to the motion of objects and the forces acting upon them, including incorrect trajectories, gravity, momentum, friction, and collisions.",
+        "count": 276
+      },
+      {
+        "name": "object_permanence_and_conservation",
+        "definition": "Violations of the principle that objects and mass are conserved, including objects spontaneously appearing, disappearing, duplicating, or morphing their fundamental identity.",
+        "count": 45
+      },
+      {
+        "name": "material_properties",
+        "definition": "Errors concerning the intrinsic physical qualities of a substance, such as its rigidity, elasticity, viscosity, granular nature, or how it deforms under stress.",
+        "count": 36
+      }
+    ],
+    "refined_dims": [
+      {
+        "name": "mechanics",
+        "definition": "Errors related to the motion of objects and the forces acting upon them, including incorrect trajectories, gravity, momentum, friction, and collisions.",
+        "beta_std": -0.7894952970625189,
+        "spearman_dim": -0.3375895651860398,
+        "sign_consistency": 1.0,
+        "verdict": "PREDICTIVE"
+      },
+      {
+        "name": "object_permanence_and_conservation",
+        "definition": "Violations of the principle that objects and mass are conserved, including objects spontaneously appearing, disappearing, duplicating, or morphing their fundamental identity.",
+        "beta_std": -0.193872297167968,
+        "spearman_dim": -0.36949528407077714,
+        "sign_consistency": 1.0,
+        "verdict": "PREDICTIVE"
+      },
+      {
+        "name": "material_properties",
+        "definition": "Errors in the structural integrity or state of a material, such as incorrect rigidity, elasticity, viscosity, fracture, or aggregation (e.g. granular vs. cohesive), especially in response to a force.",
+        "beta_std": -0.33458584505428796,
+        "spearman_dim": -0.35217437415304076,
+        "sign_consistency": 1.0,
+        "verdict": "PREDICTIVE"
+      },
+      {
+        "name": "causality_and_agency",
+        "definition": "Errors in the logical or temporal sequence of cause and effect, where reactions are visibly disconnected from, mis-timed with, or disproportionate to their causes.",
+        "beta_std": 0.2847723729503036,
+        "spearman_dim": -0.3020592895028676,
+        "sign_consistency": 1.0,
+        "verdict": "PREDICTIVE"
+      }
+    ],
+    "refined_n_dims": 4,
+    "n_effective_dims": 3,
+    "halo": 0.39688620912186334,
+    "dim_specificity_gain": -0.025877977034304556,
+    "stop_reason": "max_rounds"
+  },
+  "mimo25": {
+    "display": "mimo-v2.5",
+    "family": "Xiaomi MiMo",
+    "color": "#ef4444",
+    "phygen_sp": 0.3173137252252253,
+    "seed_dims": [
+      {
+        "name": "dynamics_and_kinematics",
+        "definition": "Errors related to the motion of objects and systems, including incorrect trajectories, gravity defiance, flawed collisions, and violations of momentum, energy, force, friction, rotation, and fluid/aerodynamic behavior.",
+        "count": 218
+      },
+      {
+        "name": "causality_and_object_permanence",
+        "definition": "Errors where objects or substances appear, disappear, teleport, change identity (shape, color, type), or pass through one another, as well as failures of cause and effect where an event happens without a source or an action has no consequence.",
+        "count": 74
+      },
+      {
+        "name": "material_properties",
+        "definition": "Errors where materials behave incorrectly, such as a rigid object being flexible, a flexible object being rigid, a liquid having the wrong viscosity, or a solid fracturing in an unrealistic way.",
+        "count": 59
+      },
+      {
+        "name": "thermodynamics_and_optics",
+        "definition": "Errors related to heat, temperature, phase changes, and the behavior of light, such as incorrect spark generation, missing steam, or visible air.",
+        "count": 8
+      }
+    ],
+    "refined_dims": [
+      {
+        "name": "causality_and_object_permanence",
+        "definition": "Errors where objects or substances appear, disappear, teleport, change identity (shape, color, type), or pass through one another, as well as failures of cause and effect where an event happens without a source or an action has no consequence.",
+        "beta_std": -0.35843777476096894,
+        "spearman_dim": -0.3457064337801591,
+        "sign_consistency": 1.0,
+        "verdict": "PREDICTIVE"
+      },
+      {
+        "name": "material_properties",
+        "definition": "Errors where materials behave incorrectly, such as a rigid object being flexible, a flexible object being rigid, a liquid having the wrong viscosity, or a solid fracturing in an unrealistic way.",
+        "beta_std": -0.28073374231488124,
+        "spearman_dim": -0.3135351717669075,
+        "sign_consistency": 1.0,
+        "verdict": "PREDICTIVE"
+      },
+      {
+        "name": "thermodynamics_and_optics",
+        "definition": "Errors related to non-mechanical energy, including incorrect thermal effects (heat, temperature, phase changes), or the behavior of light and radiation (unrealistic glows, shadows, reflections, refraction).",
+        "beta_std": -0.06773582490790668,
+        "spearman_dim": -0.16419332024331687,
+        "sign_consistency": 0.8,
+        "verdict": "WEAK"
+      },
+      {
+        "name": "kinematics",
+        "definition": "Errors in the geometry of motion, including impossible trajectories, velocities, accelerations, or rotations (e.g., an object hovering, moving at unnatural speeds, or defying gravity).",
+        "beta_std": 0.07411196322704487,
+        "spearman_dim": -0.30448429964830276,
+        "sign_consistency": 1.0,
+        "verdict": "WEAK"
+      },
+      {
+        "name": "dynamics",
+        "definition": "Errors in the causes of motion, involving incorrect forces, energy, momentum, or friction, often seen in flawed collisions, impacts, or interactions between objects.",
+        "beta_std": -0.5909413060492896,
+        "spearman_dim": -0.3785674839135639,
+        "sign_consistency": 1.0,
+        "verdict": "PREDICTIVE"
+      }
+    ],
+    "refined_n_dims": 5,
+    "n_effective_dims": 3,
+    "halo": 0.37426246071398933,
+    "dim_specificity_gain": -0.04462912171604616,
+    "stop_reason": "max_rounds"
+  },
+  "mimo25think": {
+    "display": "mimo-v2.5-think",
+    "family": "Xiaomi MiMo",
+    "color": "#ef4444",
+    "phygen_sp": 0.2472074121380922,
+    "seed_dims": [
+      {
+        "name": "mechanics",
+        "definition": "Errors related to forces, motion, gravity, collisions, momentum, energy, friction, and trajectories.",
+        "count": 222
+      },
+      {
+        "name": "material_properties",
+        "definition": "Errors related to the intrinsic physical characteristics of substances, such as rigidity, elasticity, viscosity, and hardness.",
+        "count": 66
+      },
+      {
+        "name": "thermodynamics_and_fluids",
+        "definition": "Errors involving heat, combustion, and the behavior of fluids (liquids and gases), including pressure, buoyancy, and flow dynamics.",
+        "count": 47
+      },
+      {
+        "name": "object_permanence_and_conservation",
+        "definition": "Errors where objects or their properties (mass, identity) are not conserved, including spontaneous appearance/disappearance, teleportation, or transformation.",
+        "count": 35
+      },
+      {
+        "name": "optics",
+        "definition": "Errors related to the behavior of light, including shadows, reflections, transparency, and color.",
+        "count": 8
+      }
+    ],
+    "refined_dims": [
+      {
+        "name": "mechanics",
+        "definition": "Errors related to forces, motion, gravity, collisions, momentum, energy, friction, and trajectories.",
+        "beta_std": -0.8400303032325551,
+        "spearman_dim": -0.4016229919414941,
+        "sign_consistency": 1.0,
+        "verdict": "PREDICTIVE"
+      },
+      {
+        "name": "material_properties",
+        "definition": "Errors related to the intrinsic physical characteristics of substances, such as rigidity, elasticity, viscosity, and hardness.",
+        "beta_std": -0.40274617809024393,
+        "spearman_dim": -0.40916791413830256,
+        "sign_consistency": 1.0,
+        "verdict": "PREDICTIVE"
+      },
+      {
+        "name": "object_permanence_and_conservation",
+        "definition": "Errors where objects or their properties (mass, identity) are not conserved, including spontaneous appearance/disappearance, teleportation, or transformation.",
+        "beta_std": -0.08580003357108981,
+        "spearman_dim": -0.3606704198933559,
+        "sign_consistency": 0.8,
+        "verdict": "WEAK"
+      },
+      {
+        "name": "optics",
+        "definition": "Errors related to the geometric behavior of light, such as the incorrect shape, direction, or existence of shadows and reflections.",
+        "beta_std": 0.2373008145126921,
+        "spearman_dim": -0.25902243848340184,
+        "sign_consistency": 1.0,
+        "verdict": "PREDICTIVE"
+      }
+    ],
+    "refined_n_dims": 4,
+    "n_effective_dims": 3,
+    "halo": 0.41960154149860174,
+    "dim_specificity_gain": -0.013866110609324744,
+    "stop_reason": "max_rounds"
+  },
+  "mimov2": {
+    "display": "mimo-v2-omni",
+    "family": "Xiaomi MiMo",
+    "color": "#ef4444",
+    "phygen_sp": 0.29405210213001526,
+    "seed_dims": [
+      {
+        "name": "mechanics_rigid_and_deformable",
+        "definition": "Errors related to the motion, forces, and interactions of solid objects, including gravity, momentum, friction, collisions, and trajectories.",
+        "count": 184
+      },
+      {
+        "name": "material_properties",
+        "definition": "Errors where substances exhibit incorrect intrinsic characteristics such as rigidity, elasticity, viscosity, hardness, or phase-change behavior.",
+        "count": 51
+      },
+      {
+        "name": "object_permanence_and_causality",
+        "definition": "Fundamental errors where objects or their properties change, appear, or disappear without a physical cause, or where events happen in an illogical or impossible sequence (e.g., time reversal).",
+        "count": 42
+      },
+      {
+        "name": "mechanics_fluid_and_granular",
+        "definition": "Errors involving the incorrect behavior of liquids, gases, or collections of particles like sand, snow, or dust.",
+        "count": 33
+      }
+    ],
+    "refined_dims": [
+      {
+        "name": "mechanics_rigid_and_deformable",
+        "definition": "Errors related to the motion, forces, and interactions of solid objects, including gravity, momentum, friction, collisions, and trajectories.",
+        "beta_std": -1.1238224563592663,
+        "spearman_dim": -0.3122225178259943,
+        "sign_consistency": 1.0,
+        "verdict": "PREDICTIVE"
+      },
+      {
+        "name": "material_properties",
+        "definition": "Errors where substances exhibit incorrect intrinsic characteristics such as rigidity, elasticity, viscosity, hardness, or phase-change behavior.",
+        "beta_std": 0.14675649119048673,
+        "spearman_dim": -0.26373711210152945,
+        "sign_consistency": 1.0,
+        "verdict": "PREDICTIVE"
+      },
+      {
+        "name": "object_permanence_and_causality",
+        "definition": "Fundamental errors where objects or their properties change, appear, or disappear without a physical cause, or where events happen in an illogical or impossible sequence (e.g., time reversal).",
+        "beta_std": -0.21409056007272645,
+        "spearman_dim": -0.3391388123954568,
+        "sign_consistency": 1.0,
+        "verdict": "PREDICTIVE"
+      }
+    ],
+    "refined_n_dims": 3,
+    "n_effective_dims": 2,
+    "halo": 0.3254699047941594,
+    "dim_specificity_gain": -0.00617560472159101,
+    "stop_reason": "no_improvement"
+  },
+  "mimov2think": {
+    "display": "mimo-v2-omni-think",
+    "family": "Xiaomi MiMo",
+    "color": "#ef4444",
+    "phygen_sp": 0.23445573538385828,
+    "seed_dims": [
+      {
+        "name": "mechanics",
+        "definition": "Errors related to forces, motion, energy, and interactions between objects, including gravity, momentum, friction, and collisions.",
+        "count": 188
+      },
+      {
+        "name": "material_properties",
+        "definition": "Errors related to the intrinsic physical characteristics of substances, including solids (rigidity, elasticity, fracture), liquids (viscosity, fluid dynamics), and granular materials.",
+        "count": 75
+      },
+      {
+        "name": "causality_and_conservation",
+        "definition": "Errors involving violations of fundamental logical principles like cause-and-effect, conservation of mass or identity, or object permanence.",
+        "count": 56
+      },
+      {
+        "name": "optics",
+        "definition": "Errors related to the behavior and properties of light, such as shadows, reflections, refraction, and transparency.",
+        "count": 5
+      }
+    ],
+    "refined_dims": [
+      {
+        "name": "material_properties",
+        "definition": "Errors related to the intrinsic physical characteristics of substances, including solids (rigidity, elasticity, fracture), liquids (viscosity, fluid dynamics), and granular materials.",
+        "beta_std": -0.26101366377271107,
+        "spearman_dim": -0.2612798904293173,
+        "sign_consistency": 1.0,
+        "verdict": "PREDICTIVE"
+      },
+      {
+        "name": "optics",
+        "definition": "Errors related to the behavior and properties of light, such as shadows, reflections, refraction, and transparency.",
+        "beta_std": 0.23433271560004604,
+        "spearman_dim": -0.21684715471087854,
+        "sign_consistency": 1.0,
+        "verdict": "PREDICTIVE"
+      },
+      {
+        "name": "dynamics_and_conservation",
+        "definition": "Errors related to forces, motion, and energy, or violations of fundamental conservation laws (e.g., momentum, mass, object identity) and cause-and-effect.",
+        "beta_std": -1.126437174731627,
+        "spearman_dim": -0.2982063033681929,
+        "sign_consistency": 1.0,
+        "verdict": "PREDICTIVE"
+      }
+    ],
+    "refined_n_dims": 3,
+    "n_effective_dims": 2,
+    "halo": 0.2747120522742378,
+    "dim_specificity_gain": 0.016451376175454557,
+    "stop_reason": "no_improvement"
+  },
+  "seed20lite": {
+    "display": "seed-2.0-lite",
+    "family": "ByteDance Seed",
+    "color": "#00b8d4",
+    "phygen_sp": 0.2612334572009346,
+    "seed_dims": [
+      {
+        "name": "mechanics",
+        "definition": "Errors related to the motion of objects and the forces acting upon them, including gravity, collisions, momentum, friction, pressure, and trajectories.",
+        "count": 120
+      },
+      {
+        "name": "material_properties",
+        "definition": "Errors where objects behave in a way that contradicts their intrinsic physical properties, such as hardness, elasticity, viscosity, or structural integrity.",
+        "count": 33
+      },
+      {
+        "name": "conservation_and_permanence",
+        "definition": "Errors violating fundamental principles of object permanence and conservation of mass, where objects spontaneously appear, disappear, multiply, or transform their fundamental identity.",
+        "count": 13
+      },
+      {
+        "name": "thermodynamics",
+        "definition": "Errors involving heat transfer, temperature, and phase changes (e.g., melting, boiling, freezing).",
+        "count": 2
+      }
+    ],
+    "refined_dims": [
+      {
+        "name": "mechanics",
+        "definition": "Errors related to the motion of objects and the forces acting upon them, including gravity, collisions, momentum, friction, pressure, and trajectories.",
+        "beta_std": -0.9991999973306989,
+        "spearman_dim": -0.27662319408224406,
+        "sign_consistency": 1.0,
+        "verdict": "PREDICTIVE"
+      },
+      {
+        "name": "thermodynamics",
+        "definition": "Errors involving heat transfer, temperature, and phase changes (e.g., melting, boiling, freezing).",
+        "beta_std": 0.004616333497247667,
+        "spearman_dim": 0.00202020202020202,
+        "sign_consistency": 0.4,
+        "verdict": "NOISE"
+      },
+      {
+        "name": "object_integrity",
+        "definition": "Errors where objects violate principles of their material composition or continued existence, including material properties (e.g., hardness, elasticity), conservation of mass, and object permanence (e.g., appearing, disappearing, transforming).",
+        "beta_std": -0.25306033141668716,
+        "spearman_dim": -0.22934947805184971,
+        "sign_consistency": 1.0,
+        "verdict": "PREDICTIVE"
+      }
+    ],
+    "refined_n_dims": 3,
+    "n_effective_dims": 2,
+    "halo": 0.3277889773649238,
+    "dim_specificity_gain": -0.019737070562007353,
+    "stop_reason": "max_rounds"
+  },
+  "seed20litethink": {
+    "display": "seed-2.0-lite-think",
+    "family": "ByteDance Seed",
+    "color": "#00b8d4",
+    "phygen_sp": 0.30964369382599477,
+    "seed_dims": [
+      {
+        "name": "kinematics_and_dynamics",
+        "definition": "Errors involving the motion of objects and the forces that cause it, including gravity, momentum, collisions, energy, friction, and fluid dynamics.",
+        "count": 108
+      },
+      {
+        "name": "material_properties",
+        "definition": "Errors related to the intrinsic physical characteristics of substances, such as rigidity, elasticity, viscosity, hardness, and fracture mechanics.",
+        "count": 28
+      },
+      {
+        "name": "object_permanence",
+        "definition": "Errors violating the principle that objects continue to exist with consistent properties, including spontaneous creation, destruction, teleportation, or transformation.",
+        "count": 12
+      }
+    ],
+    "refined_dims": [
+      {
+        "name": "kinematics_and_dynamics",
+        "definition": "Errors in the trajectory, velocity, or acceleration of objects, particularly concerning gravity, momentum, and inertia, excluding violations rooted in material interactions or object identity.",
+        "beta_std": -0.7439914766859828,
+        "spearman_dim": -0.37717061338308117,
+        "sign_consistency": 1.0,
+        "verdict": "PREDICTIVE"
+      },
+      {
+        "name": "material_properties",
+        "definition": "Errors related to the intrinsic physical characteristics of substances, such as rigidity, elasticity, viscosity, hardness, and fracture mechanics.",
+        "beta_std": -0.47846595855597596,
+        "spearman_dim": -0.2471641106028188,
+        "sign_consistency": 1.0,
+        "verdict": "PREDICTIVE"
+      },
+      {
+        "name": "object_permanence",
+        "definition": "Errors violating the principle that objects continue to exist with consistent properties, including spontaneous creation, destruction, teleportation, or transformation.",
+        "beta_std": -0.33836103019819264,
+        "spearman_dim": -0.2203015736952785,
+        "sign_consistency": 1.0,
+        "verdict": "PREDICTIVE"
+      }
+    ],
+    "refined_n_dims": 3,
+    "n_effective_dims": 3,
+    "halo": 0.41223026326840423,
+    "dim_specificity_gain": 0.009613890640678968,
+    "stop_reason": "no_improvement"
+  },
+  "novalite": {
+    "display": "nova-2-lite",
+    "family": "Amazon Nova",
+    "color": "#a855f7",
+    "phygen_sp": 0.21534273923579902,
+    "seed_dims": [
+      {
+        "name": "mechanics",
+        "definition": "Errors involving the motion of objects and the forces that cause it, including trajectory, collisions, friction, gravity, momentum, and fluid/granular dynamics.",
+        "count": 158
+      },
+      {
+        "name": "material_properties",
+        "definition": "Errors related to the intrinsic properties of materials, such as their response to forces (elasticity, rigidity, fragility), their substance (conservation of mass), or their interaction with light (color).",
+        "count": 26
+      },
+      {
+        "name": "thermodynamics",
+        "definition": "Errors involving heat, temperature, combustion, and changes in the state of matter due to thermal processes (e.g., evaporation, boiling).",
+        "count": 6
+      }
+    ],
+    "refined_dims": [
+      {
+        "name": "mechanics",
+        "definition": "Errors involving the motion of objects and the forces that cause it, including trajectory, collisions, friction, gravity, momentum, and fluid/granular dynamics.",
+        "beta_std": -1.0464224075730597,
+        "spearman_dim": -0.25292768524236936,
+        "sign_consistency": 1.0,
+        "verdict": "PREDICTIVE"
+      },
+      {
+        "name": "material_properties",
+        "definition": "Errors related to the intrinsic substance of materials, such as their conservation of mass, absorption, changes in phase state not caused by temperature, or optical properties like color and transparency.",
+        "beta_std": -0.31007842263380725,
+        "spearman_dim": -0.178065122931382,
+        "sign_consistency": 1.0,
+        "verdict": "PREDICTIVE"
+      },
+      {
+        "name": "thermodynamics",
+        "definition": "Errors involving heat, temperature, combustion, and changes in the state of matter due to thermal processes (e.g., evaporation, boiling).",
+        "beta_std": -0.14510602555205146,
+        "spearman_dim": -0.0071427306075088496,
+        "sign_consistency": 0.8,
+        "verdict": "NOISE"
+      }
+    ],
+    "refined_n_dims": 3,
+    "n_effective_dims": 2,
+    "halo": 0.29521121487378005,
+    "dim_specificity_gain": -0.03311760017318499,
+    "stop_reason": "no_improvement"
+  },
+  "glm5vturbo": {
+    "display": "glm-5v-turbo",
+    "family": "Zhipu GLM",
+    "color": "#7c4dff",
+    "phygen_sp": 0.1811545004252322,
+    "seed_dims": [
+      {
+        "name": "mechanics",
+        "definition": "Errors related to the motion of objects, including forces, energy, momentum, gravity, collisions, and fluid/granular dynamics.",
+        "count": 166
+      },
+      {
+        "name": "material_properties",
+        "definition": "Errors concerning the intrinsic physical behavior of materials, such as elasticity, rigidity, viscosity, hardness, and fracture mechanics.",
+        "count": 34
+      },
+      {
+        "name": "object_identity_and_properties",
+        "definition": "Errors where an object's fundamental form, composition, or properties are incorrect or change illogically, distinct from dynamic physical behavior.",
+        "count": 18
+      },
+      {
+        "name": "optics",
+        "definition": "Errors involving the behavior and properties of light, such as shadows, reflections, color consistency, and motion blur.",
+        "count": 13
+      },
+      {
+        "name": "thermodynamics",
+        "definition": "Errors related to heat, temperature, and energy conversion, including phase changes like melting, boiling, or burning.",
+        "count": 6
+      }
+    ],
+    "refined_dims": [
+      {
+        "name": "mechanics",
+        "definition": "Errors in the trajectory, velocity, acceleration, and orientation of objects under non-contact forces like gravity or due to initial conditions, focusing on abstract kinematics and dynamics (e.g., projectile motion, conservation of momentum) separate from contact-dependent outcomes.",
+        "beta_std": -0.8241950657731131,
+        "spearman_dim": -0.2074041682621995,
+        "sign_consistency": 1.0,
+        "verdict": "PREDICTIVE"
+      },
+      {
+        "name": "optics",
+        "definition": "Errors involving the behavior and properties of light, such as shadows, reflections, color consistency, and motion blur.",
+        "beta_std": -0.18666843355993293,
+        "spearman_dim": -0.2169026848658624,
+        "sign_consistency": 0.8,
+        "verdict": "PREDICTIVE"
+      },
+      {
+        "name": "thermodynamics",
+        "definition": "Errors related to heat, temperature, and energy conversion, including phase changes like melting, boiling, or burning.",
+        "beta_std": -0.14507424051984535,
+        "spearman_dim": -0.16744037352523974,
+        "sign_consistency": 1.0,
+        "verdict": "PREDICTIVE"
+      },
+      {
+        "name": "object_and_material_integrity",
+        "definition": "Errors where an object's form, composition, or intrinsic material properties (e.g., rigidity, hardness, texture) are incorrect, change illogically, or behave in a physically inconsistent manner.",
+        "beta_std": -0.23385642713089588,
+        "spearman_dim": -0.19091281996882145,
+        "sign_consistency": 1.0,
+        "verdict": "PREDICTIVE"
+      }
+    ],
+    "refined_n_dims": 4,
+    "n_effective_dims": 3,
+    "halo": 0.21395292743228725,
+    "dim_specificity_gain": -0.006594045576386237,
+    "stop_reason": "max_rounds"
+  },
+  "glm46vthink": {
+    "display": "glm-4.6v-think",
+    "family": "Zhipu GLM",
+    "color": "#7c4dff",
+    "phygen_sp": 0.0367884710112824,
+    "seed_dims": [
+      {
+        "name": "kinematics_and_dynamics",
+        "definition": "Errors related to the motion of rigid bodies, including incorrect trajectories, forces, momentum, friction, gravity, balance, and collisions.",
+        "count": 202
+      },
+      {
+        "name": "scene_mismatch",
+        "definition": "Errors where the generated video fails to depict the action, object, or premise described in the prompt.",
+        "count": 72
+      },
+      {
+        "name": "material_properties",
+        "definition": "Errors where materials behave incorrectly, such as issues with rigidity, elasticity, viscosity, hardness, fracture, or deformation.",
+        "count": 40
+      },
+      {
+        "name": "object_permanence",
+        "definition": "Errors involving objects violating their physical existence, such as spontaneously appearing, disappearing, or passing through other solid objects.",
+        "count": 26
+      },
+      {
+        "name": "fluid_and_particle_dynamics",
+        "definition": "Errors in the behavior of non-solid substances like liquids, gases, smoke, or granular materials (e.g., sand, snow).",
+        "count": 20
+      },
+      {
+        "name": "optics",
+        "definition": "Errors related to the behavior of light, including incorrect colors, shadows, reflections, or transparency.",
+        "count": 7
+      },
+      {
+        "name": "thermodynamics",
+        "definition": "Errors involving heat, fire, temperature, and phase changes (e.g., melting, boiling, vaporization).",
+        "count": 5
+      }
+    ],
+    "refined_dims": [
+      {
+        "name": "material_properties",
+        "definition": "Errors where materials behave incorrectly, such as issues with rigidity, elasticity, viscosity, hardness, fracture, or deformation.",
+        "beta_std": -0.6017660576182848,
+        "spearman_dim": -0.22633378960698444,
+        "sign_consistency": 1.0,
+        "verdict": "PREDICTIVE"
+      },
+      {
+        "name": "object_permanence",
+        "definition": "Errors involving objects violating their physical existence, such as spontaneously appearing, disappearing, or passing through other solid objects.",
+        "beta_std": -0.050310300734068246,
+        "spearman_dim": -0.2318782920860377,
+        "sign_consistency": 0.6,
+        "verdict": "WEAK"
+      },
+      {
+        "name": "fluid_and_particle_dynamics",
+        "definition": "Errors in the behavior of non-solid substances like liquids, gases, smoke, or granular materials (e.g., sand, snow).",
+        "beta_std": -0.4531917375066886,
+        "spearman_dim": -0.0024927007772145285,
+        "sign_consistency": 1.0,
+        "verdict": "NOISE"
+      },
+      {
+        "name": "optics",
+        "definition": "Errors related to the behavior of light, including incorrect colors, shadows, reflections, or transparency.",
+        "beta_std": 0.24976112538992573,
+        "spearman_dim": -0.06343386256190696,
+        "sign_consistency": 0.8,
+        "verdict": "NOISE"
+      },
+      {
+        "name": "thermodynamics",
+        "definition": "Errors involving heat, fire, temperature, and phase changes (e.g., melting, boiling, vaporization).",
+        "beta_std": -0.20581345783872246,
+        "spearman_dim": -0.102020202020202,
+        "sign_consistency": 0.8,
+        "verdict": "PREDICTIVE"
+      },
+      {
+        "name": "trajectory_and_momentum",
+        "definition": "Errors in the path, velocity, and momentum of objects, such as incorrect projectile arcs, unnatural acceleration, or violations of momentum in collisions.",
+        "beta_std": -0.7258854077123678,
+        "spearman_dim": -0.12933757638742474,
+        "sign_consistency": 1.0,
+        "verdict": "PREDICTIVE"
+      },
+      {
+        "name": "stability_and_contact_physics",
+        "definition": "Errors related to balance, equilibrium, friction, and structural support, such as objects being unnaturally stable or unstable, or incorrect interactions between surfaces.",
+        "beta_std": 0.039730490994371606,
+        "spearman_dim": -0.08136345597095819,
+        "sign_consistency": 0.6,
+        "verdict": "NOISE"
+      }
+    ],
+    "refined_n_dims": 7,
+    "n_effective_dims": 5,
+    "halo": 0.19028287311675365,
+    "dim_specificity_gain": -0.027067445177206856,
+    "stop_reason": "max_rounds"
+  },
+  "rekaedge": {
+    "display": "reka-edge",
+    "family": "Reka",
+    "color": "#14b8a6",
+    "phygen_sp": 0.07005933007594232,
+    "seed_dims": [
+      {
+        "name": "mechanics",
+        "definition": "Errors related to the motion, forces, and interactions of macroscopic objects, including trajectories, gravity, collisions, momentum, friction, and stability.",
+        "count": 130
+      },
+      {
+        "name": "object_properties",
+        "definition": "Errors related to the intrinsic characteristics of solid objects, such as rigidity, elasticity, fragility, hardness, and structural integrity under stress.",
+        "count": 28
+      },
+      {
+        "name": "fluid_mechanics",
+        "definition": "Errors concerning the behavior of liquids and gases, including flow, viscosity, buoyancy, pressure, waves, and aerodynamic forces.",
+        "count": 16
+      },
+      {
+        "name": "thermodynamics",
+        "definition": "Errors involving heat, temperature, and phase changes, such as melting, freezing, burning, or thermal effects on materials.",
+        "count": 9
+      }
+    ],
+    "refined_dims": [
+      {
+        "name": "mechanics",
+        "definition": "Errors related to the motion, forces, and interactions of macroscopic objects, including trajectories, gravity, collisions, momentum, friction, and stability.",
+        "beta_std": -0.5752296582960461,
+        "spearman_dim": -0.23206033117621577,
+        "sign_consistency": 1.0,
+        "verdict": "PREDICTIVE"
+      },
+      {
+        "name": "fluid_mechanics",
+        "definition": "Errors concerning the behavior of liquids and gases, including flow, viscosity, buoyancy, pressure, waves, and aerodynamic forces.",
+        "beta_std": 0.08070782608777236,
+        "spearman_dim": -0.17369795585325842,
+        "sign_consistency": 0.8,
+        "verdict": "WEAK"
+      },
+      {
+        "name": "material_properties",
+        "definition": "Errors related to the intrinsic characteristics of materials, such as rigidity, elasticity, fragility, structural integrity, and changes in state like melting, freezing, or burning.",
+        "beta_std": -0.13543394542342152,
+        "spearman_dim": -0.11572633054983017,
+        "sign_consistency": 1.0,
+        "verdict": "PREDICTIVE"
+      }
+    ],
+    "refined_n_dims": 3,
+    "n_effective_dims": 3,
+    "halo": 0.1817868635219613,
+    "dim_specificity_gain": -0.030399011080123994,
+    "stop_reason": "no_improvement"
+  },
+  "glm46v": {
+    "display": "glm-4.6v",
+    "family": "Zhipu GLM",
+    "color": "#7c4dff",
+    "phygen_sp": 0.11618766069491682,
+    "seed_dims": [
+      {
+        "name": "mechanics",
+        "definition": "Errors related to the motion of objects and systems, including incorrect trajectories, forces, energy, momentum, gravity, collisions, fluid dynamics, and object integrity.",
+        "count": 286
+      },
+      {
+        "name": "prompt_contradiction",
+        "definition": "Errors where the generated video fundamentally contradicts the objects, actions, or setup described in the text prompt, representing a failure in instruction-following rather than a physics simulation.",
+        "count": 56
+      },
+      {
+        "name": "material_properties",
+        "definition": "Errors related to the intrinsic physical properties of materials, such as their rigidity, elasticity, hardness, viscosity, and how they deform or fracture.",
+        "count": 39
+      }
+    ],
+    "refined_dims": [
+      {
+        "name": "mechanics",
+        "definition": "Errors related to the motion of objects and systems, including incorrect trajectories, forces, energy, momentum, gravity, collisions, fluid dynamics, and object integrity.",
+        "beta_std": -0.42614461241120827,
+        "spearman_dim": -0.11797565326919311,
+        "sign_consistency": 1.0,
+        "verdict": "PREDICTIVE"
+      },
+      {
+        "name": "prompt_contradiction",
+        "definition": "Errors where the video fails to follow explicit instructions in the prompt regarding objects, actions, or setup. This dimension isolates instruction-following failures from physical plausibility, which is assessed by other dimensions.",
+        "beta_std": -0.4017003198676347,
+        "spearman_dim": 0.0035772820677627652,
+        "sign_consistency": 1.0,
+        "verdict": "NOISE"
+      },
+      {
+        "name": "material_properties",
+        "definition": "Errors related to the intrinsic physical properties of materials, such as their rigidity, elasticity, hardness, viscosity, and how they deform or fracture.",
+        "beta_std": -0.40968999012620755,
+        "spearman_dim": -0.16076335384584806,
+        "sign_consistency": 1.0,
+        "verdict": "PREDICTIVE"
+      }
+    ],
+    "refined_n_dims": 3,
+    "n_effective_dims": 3,
+    "halo": 0.12402147044408628,
+    "dim_specificity_gain": 0.014205935344033124,
+    "stop_reason": "no_improvement"
+  }
+}

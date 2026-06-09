@@ -1,0 +1,110 @@
+{
+  "types": [
+    "kinematics",
+    "dynamics",
+    "statics",
+    "material_mechanics",
+    "fluid_mechanics",
+    "conservation_laws",
+    "optics",
+    "thermodynamics"
+  ],
+  "by_type": {
+    "kinematics": [
+      {
+        "video_name": "unknown_01255",
+        "prompt": "A child bounces high on a bouncy castle, their arms outstretched, before landing gently.",
+        "n_errors": 11
+      },
+      {
+        "video_name": "unknown_01610",
+        "prompt": "A person drops one ball while juggling three, then quickly recovers and continues the pattern.",
+        "n_errors": 11
+      }
+    ],
+    "dynamics": [
+      {
+        "video_name": "unknown_00593",
+        "prompt": "A person pushes a large boulder uphill; the boulder rolls a few inches before coming to rest.",
+        "n_errors": 29
+      },
+      {
+        "video_name": "unknown_01792",
+        "prompt": "A player scoops up the ball with their stick, immediately transferring it to another player.",
+        "n_errors": 26
+      }
+    ],
+    "statics": [
+      {
+        "video_name": "unknown_00919",
+        "prompt": "A tightrope walker, wearing stilts, crosses the tightrope, the stilts slightly elevating their height above the rope.",
+        "n_errors": 5
+      },
+      {
+        "video_name": "unknown_00492",
+        "prompt": "A paraglider performs a sharp turn, the wing momentarily shifting its shape before stabilizing.",
+        "n_errors": 3
+      }
+    ],
+    "material_mechanics": [
+      {
+        "video_name": "unknown_03088",
+        "prompt": "A swift punch to the center of a board results in a clean, straight break across the board.",
+        "n_errors": 11
+      },
+      {
+        "video_name": "unknown_01583",
+        "prompt": "A pen is used to poke a hole in a soft leather wallet, creating a small puncture.",
+        "n_errors": 10
+      }
+    ],
+    "fluid_mechanics": [
+      {
+        "video_name": "unknown_02142",
+        "prompt": "Several candles are grouped together and are blown out with a single breath, causing a small plume of smoke.",
+        "n_errors": 16
+      },
+      {
+        "video_name": "unknown_00785",
+        "prompt": "A rower struggles against a strong current, the oars meeting visible resistance from the water.",
+        "n_errors": 12
+      }
+    ],
+    "conservation_laws": [
+      {
+        "video_name": "unknown_00887",
+        "prompt": "A student uses a simple, metal, hand-cranked pencil sharpener; the sharpened pencil is removed.",
+        "n_errors": 15
+      },
+      {
+        "video_name": "unknown_02471",
+        "prompt": "A frisbee lands in a sandbox, partially embedding itself in the sand.",
+        "n_errors": 12
+      }
+    ],
+    "optics": [
+      {
+        "video_name": "unknown_02805",
+        "prompt": "A person throws a water balloon at a concrete sidewalk; it bursts, leaving a small puddle.",
+        "n_errors": 4
+      },
+      {
+        "video_name": "unknown_00652",
+        "prompt": "A person uses a hairdryer and a round brush simultaneously to create smooth, straight hair.",
+        "n_errors": 3
+      }
+    ],
+    "thermodynamics": [
+      {
+        "video_name": "unknown_03337",
+        "prompt": "Water is sprayed from a sprinkler system onto a burning car, putting out the flames.",
+        "n_errors": 11
+      },
+      {
+        "video_name": "unknown_00275",
+        "prompt": "A garden hose is used to douse a bonfire, reducing the flames to embers.",
+        "n_errors": 7
+      }
+    ]
+  }
+}

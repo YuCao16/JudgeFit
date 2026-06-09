@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="description"
+        content="JudgeFit: per-VLM physics-error taxonomy discovery for video evaluation.">
+  <meta name="keywords" content="JudgeFit, VLM, video, physics, taxonomy, judge, calibration">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JudgeFit: Each Judge Its Own Yardstick</title>
+
+  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro"
+        rel="stylesheet">
+
+  <link rel="stylesheet" href="./static/css/bulma.min.css">
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <link rel="stylesheet" href="./static/css/index.css">
+  <link rel="stylesheet" href="./static/css/judgefit.css">
+  <link rel="stylesheet" href="https://cdn.datatables.net/2.1.8/css/dataTables.dataTables.min.css">
+  <link rel="icon" href="./static/images/favicon.svg">
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script src="https://cdn.datatables.net/2.1.8/js/dataTables.min.js"></script>
+  <script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+</head>
+<body>
+
+
+<section class="hero">
+  <div class="hero-body">
+    <div class="container is-max-desktop">
+      <div class="columns is-centered">
+        <div class="column has-text-centered">
+          <h1 class="title is-1 publication-title">
+            <span class="judgefit">JudgeFit:</span> Each Judge Its Own Yardstick
+          </h1>
+          <h2 class="subtitle is-3 publication-subtitle">
+            Discovering Per-VLM Taxonomies for Physical Video Evaluation
+          </h2>
+          <div class="is-size-5 publication-authors">
+            <span class="author-block">
+              <a href="https://yucao16.github.io/">Yu Cao</a><sup>1</sup>,&nbsp;</span>
+            <span class="author-block">
+              <a href="https://sites.google.com/view/ziquanliu">Ziquan Liu</a><sup>1</sup>,&nbsp;</span>
+            <span class="author-block">
+              <a href="https://zhangzhensong.github.io/">Zhensong Zhang</a><sup>2</sup>,&nbsp;</span>
+            <span class="author-block">
+              <a href="https://jiankangdeng.github.io/">Jiankang Deng</a><sup>3</sup>,&nbsp;</span>
+            <span class="author-block">
+              <a href="https://ssgong.github.io/">Shaogang Gong</a><sup>1</sup>,&nbsp;</span>
+            <span class="author-block">
+              <a href="https://scholar.google.com/citations?user=9a1PjCIAAAAJ&amp;hl=en">Jifei Song</a><sup>2</sup></span>
+          </div>
+
+          <div class="is-size-5 publication-authors">
+            <span class="author-block"><sup>1</sup>Queen Mary University of London,&nbsp;&nbsp;</span>
+            <span class="author-block"><sup>2</sup>Huawei Darwin Research Center,&nbsp;&nbsp;</span>
+            <span class="author-block"><sup>3</sup>Imperial College London</span>
+          </div>
+
+          <div class="column has-text-centered">
+            <div class="publication-links">
+              <!-- Paper (coming soon) -->
+              <span class="link-block">
+                <a class="external-link button is-normal is-rounded is-dark"
+                   style="opacity:0.55;cursor:not-allowed" title="Coming soon">
+                  <span class="icon"><i class="fas fa-file-pdf"></i></span>
+                  <span>Paper (soon)</span>
+                </a>
+              </span>
+              <!-- Code -->
+              <span class="link-block">
+                <a href="https://github.com/YuCao16/JudgeFit"
+                   class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon"><i class="fab fa-github"></i></span>
+                  <span>Code</span>
+                </a>
+              </span>
+              <!-- Leaderboard -->
+              <span class="link-block">
+                <a href="#leaderboard"
+                   class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon"><i class="fas fa-chart-bar"></i></span>
+                  <span>Leaderboard</span>
+                </a>
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="section">
+  <div class="container is-max-desktop">
+    <!-- Abstract. -->
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3">Abstract</h2>
+        <div class="content has-text-justified">
+          <p>
+            Maintaining physical consistency in video generators and world
+            models increasingly relies on vision-language models (VLMs) as
+            automated judges that provide reward signals, ranking decisions,
+            and data-filtering criteria. Yet VLMs differ substantially in
+            training data and architecture, encoding physical phenomena
+            through distinct internal representations. A single global
+            evaluation schema therefore gives every VLM the same axes of
+            competence, regardless of what each can actually perceive. We
+            propose <span class="judgefit">JudgeFit</span>, an iterative
+            refinement procedure that discovers a per-VLM evaluation
+            taxonomy. An initial taxonomy is constructed by prompting the
+            target VLM to enumerate physics errors on a small set of videos
+            and clustering the resulting descriptions. The taxonomy is then
+            refined through a diagnostic step: we calibrate the VLM's
+            per-dimension scores to human physical-commonsense ratings,
+            diagnose which dimensions it scores unreliably or redundantly,
+            and prompt an LLM to repair them, iterating until convergence.
+            We further instantiate this procedure as a benchmark and apply
+            it to <strong>16 VLMs spanning eight model families</strong>. The
+            refined taxonomy outperforms the global-schema baseline on
+            held-out videos for <strong>every VLM tested</strong>, with a
+            mean relative improvement of approximately <strong>32%</strong>.
+            Beyond aggregate accuracy, the per-VLM profiles expose
+            model-specific blind spots that overall rankings cannot
+            anticipate, with reliability patterns differing markedly across
+            model families.
+          </p>
+        </div>
+      </div>
+    </div>
+    <!--/ Abstract. -->
+  </div>
+</section>
+
+
+<section class="hero teaser">
+  <div class="container is-max-widescreen">
+    <div class="hero-body">
+      <div id="radar-picker"></div>
+
+      <div class="radar-pair">
+        <div class="radar-chart" id="radar-phygen"></div>
+        <div class="radar-chart" id="radar-canonical"></div>
+      </div>
+
+      <h2 class="subtitle has-text-centered">
+        Under the fixed four-domain schema (left), VLM scores collapse onto a
+        single <em>mechanics</em> axis. Under our <span class="judgefit">JudgeFit</span>
+        per-VLM refined taxonomy (right), every dimension becomes
+        discriminative and each model's profile is distinct.
+      </h2>
+    </div>
+  </div>
+</section>
+
+
+<section class="section">
+  <div class="container is-max-widescreen">
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3">Method</h2>
+
+        <figure class="image pipeline-figure">
+          <img src="./static/images/pipeline.png"
+               alt="JudgeFit two-stage pipeline: seed (open annotation + LLM clustering)
+                    on the left, refine (calibration-diagnosis-edit loop) on the right.">
+        </figure>
+
+        <div class="content has-text-justified">
+          <p>
+            <span class="judgefit">JudgeFit</span> has two stages.
+            <strong>Stage 1 (Seed)</strong>: the target VLM enumerates
+            physics errors on a small annotation set in free-form text, with
+            no predefined dimensions. An LLM then clusters the pooled
+            descriptions into named, defined categories — the seed taxonomy
+            T<sub>0</sub>. Because T<sub>0</sub> is built only
+            from the judge's own descriptions, an error class the VLM never
+            mentions yields no dimension.
+            <strong>Stage 2 (Refine)</strong>: a ridge-regression calibrator
+            maps the VLM's per-dimension scores to human PC ratings. From its
+            fit we read three signals per dimension — standardized
+            coefficient β, sign consistency π, and Spearman ρ with human
+            ratings — and the LLM editor proposes local edits over five
+            operations: <strong>DROP / REDEFINE / MERGE / ADD / SPLIT</strong>.
+            A candidate is kept only if the selection objective
+            improves. The loop converges within roughly two refinement rounds.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="section" id="leaderboard">
+  <div class="container is-max-widescreen">
+    <h2 class="title is-3 has-text-centered">Leaderboard</h2>
+    <p class="content has-text-centered">
+      Spearman rank correlation between predicted PC and human PC on a
+      held-out test set of 100 videos, stratified to 20 per PC level.
+      Hover any dimension chip to see its definition and verdict.
+    </p>
+
+    <div class="family-filter has-text-centered" id="family-filter"></div>
+
+    <div class="table-wrap">
+      <table id="leaderboard-table" class="display compact">
+        <thead><tr>
+          <th>#</th>
+          <th>VLM</th>
+          <th>Family</th>
+          <th>Phygen</th>
+          <th>Seed</th>
+          <th>Refine</th>
+          <th>Gain<br><small class="nowrap">(r&nbsp;−&nbsp;p)</small></th>
+          <th>Refined taxonomy dimensions</th>
+        </tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+
+  </div>
+</section>
+
+
+<section class="section sample-section" id="samples">
+  <div class="container is-max-widescreen">
+    <h2 class="title is-3 has-text-centered">Same Video, Different Eyes</h2>
+    <p class="content has-text-centered">
+      For the same generated video, different VLMs notice <em>different</em>
+      physics violations. This is the raw signal
+      <span class="judgefit">JudgeFit</span> uses to discover a per-VLM
+      taxonomy — what one model overlooks may dominate another's report.
+    </p>
+
+    <div class="sample-picker has-text-centered" id="sample-picker"></div>
+    <div id="sample-display" class="sample-display"></div>
+  </div>
+</section>
+
+
+<section class="section findings-section" id="findings">
+  <div class="container is-max-widescreen">
+    <h2 class="title is-3 has-text-centered">Cross-VLM Findings</h2>
+
+    <h3 class="title is-4 has-text-centered findings-subtitle">
+      Atomic-concept × VLM coverage
+    </h3>
+    <p class="content has-text-centered">
+      Each row is a VLM; each column is an atomic physics concept
+      (LLM-clustered from the union of all refined taxonomies). A filled
+      cell means that VLM has at least one refined dimension covering this
+      concept. <strong>Hover any cell</strong> to see which dimension(s),
+      with their definition and predictive verdict.
+    </p>
+
+    <div id="atomic-matrix" class="atomic-matrix-wrap"></div>
+
+
+    <h3 class="title is-4 has-text-centered findings-subtitle"
+        style="margin-top:3em">
+      Typical examples by category
+    </h3>
+    <p class="content has-text-centered">
+      For each canonical physics type, the two videos on which VLMs
+      collectively reported the most errors of that type. The errors
+      shown below are filtered to only those classified as belonging to
+      the selected category.
+    </p>
+
+    <div id="cat-picker" class="cat-picker has-text-centered"></div>
+    <div id="cat-examples" class="cat-examples"></div>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="container">
+    <div class="content has-text-centered">
+      <a class="icon-link" href="https://github.com/YuCao16/JudgeFit">
+        <i class="fab fa-github"></i>
+      </a>
+    </div>
+    <div class="columns is-centered">
+      <div class="column is-8">
+        <div class="content">
+          <p>
+            Code released under the <a href="https://opensource.org/licenses/MIT">MIT License</a>.
+            This website borrows the
+            <a href="https://github.com/nerfies/nerfies.github.io">Nerfies</a>
+            template.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+<script src="./static/js/leaderboard.js"></script>
+<script src="./static/js/samples.js"></script>
+<script src="./static/js/radar.js"></script>
+<script src="./static/js/findings.js"></script>
+<script src="./static/js/category_examples.js"></script>
+
+</body>
+</html>
